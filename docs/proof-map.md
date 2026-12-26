@@ -9,7 +9,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 2 | An even moment of modular fractions | `th:moment` | Open |
 | 3 | Comparison with earlier estimates | Supporting argument | Open |
 | 4 | A real frequency in the moment | `prop:real` | Open |
-| 5 | Two bounds from geometric sums | `lem:point`, `lem:near` | 5.1 proved, 5.2 open |
+| 5 | Two bounds from geometric sums | `lem:point`, `lem:near` | 5.1 and 5.2 proved |
 | 6 | The complementary modulus | `prop:coprime` | Open |
 | 7 | Denominators with a common prime | `lem:shrink` | Open |
 | 8 | Taking both maxima before averaging | Supporting argument | Open |
@@ -25,4 +25,7 @@ An open section may contain checked intermediate results. Its full statement is 
 - [Primitive](../ModularFractions/Primitive.lean) and [RowExcess](../ModularFractions/RowExcess.lean) open the coprimality condition. [ModularProduct](../ModularFractions/ModularProduct.lean) gives (nearest) in signed form, with [ProductGrid](../ModularFractions/ProductGrid.lean) counting the products.
 - [Pointwise](../ModularFractions/Pointwise.lean) and [TwoSums](../ModularFractions/TwoSums.lean) prove Lemma 5.1 as `point_estimate` and `weighted_estimates`. [Allowance](../ModularFractions/Allowance.lean) supplies uniform constants for every positive exponent.
 
-Lemma 5.1 is proved in full. Lemma 5.2, the analytic moment, sieve input and estimates for prime counts remain open.
+- [Window](../ModularFractions/Window.lean) handles all endpoint conventions. [SampleKernel](../ModularFractions/SampleKernel.lean) gives a finite majorant. [RealProduct](../ModularFractions/RealProduct.lean) and [SampleProfile](../ModularFractions/SampleProfile.lean) prove the one-variable estimate.
+- [FractionLists](../ModularFractions/FractionLists.lean) models ordered lists with repetitions. [Proximity](../ModularFractions/Proximity.lean) proves `proximity` and the original Lemma 5.2 as `count_near`. The error estimates following (near) are separate from that lemma.
+
+Lemmas 5.1 and 5.2 are proved. The analytic moment, sieve input and estimates for prime counts remain open.

@@ -11,4 +11,12 @@ The selected order is an explicit floor. A factorization for two arbitrary order
 - Use signed coordinates $(mz+tNq/H)/(qu)$ and split into unit strips on either side of zero. Equal strip and sign imply equal product since the differences of coordinates are integers. The nonzero residue forces the product to be nonzero even for a nonunit. The number of representations is bounded by the divisor count of its absolute value. Harmonic summation replaces the dyadic shells.
 - One allowance bounds $\tau$ up to $Y^{2A+2}$ and $1+\log(2Y)$. Its fourth power suffices in (pt), and its $(a+9)$-th power in (bigtwo). The constants after absorbing these powers are uniform in all rows and representatives. Only $N\le Y$ and the lower bounds on $Y,H$ are needed from the scale restrictions here.
 
-Lemma 5.1 is proved in full. Lemma 5.2, the analytic moment, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §5 · Real sums of fractions
+
+Take $M=\lfloor L\rfloor+1$. The square of the norm of
+$$\sum_{0\le j<M}e(jy/6)$$
+is at least $M^2/4$ whenever $|y|\le1/L$. All terms then have real part at least $1/2$. Expanding this square produces only the differences of sample indices. The noncentral products $n\,\mathrm{round}(\theta/n)$ are handled by the same unit strips as in the modular estimate. In the central part one factor of the product retains decay in the difference of the sample indices, with harmonic loss. The remaining factors use the length bound.
+
+This replaces the integral against a smooth autocorrelation for (near). It allows arbitrary translates of the integer intervals and any positive number of fractions. The original form with real intervals contained in $[-H,H]$ and at least two entries is a separate corollary. No change of the hypotheses in the published statement is required.
+
+Lemmas 5.1 and 5.2 are proved. The analytic moment, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
