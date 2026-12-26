@@ -8,7 +8,7 @@ PDF SHA-256 · `7a867ae10faac00f3c518fa91c85f0799c444a3d8fa753f62b90ebfff9edbcc9
 
 The formalization targets the hybrid even moments with a real frequency, the bilinear progression remainder, and the two uniform sieve bounds.
 
-The initial file checks the pair contraction, divisibility, scaling and exponent calculations. The analytic moment, sieve input and estimates for prime counts remain open. No Palomar submission has been made for this work.
+Lemma 5.1 is proved in full. Lemma 5.2, the analytic moment, sieve input and estimates for prime counts remain open. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
@@ -22,3 +22,5 @@ lake build
 ```
 
 The paper is by Brice Pouly. The Lean proofs were prepared with substantial assistance from OpenAI Codex (GPT-6).
+
+The pinned dependency [PrimeVariance](https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce) supplies the standard additive phase and a bound for the divisor count in positive powers of the argument. These proofs are independent of the zero results in that repository.
