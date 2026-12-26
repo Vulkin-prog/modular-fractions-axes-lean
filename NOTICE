@@ -1,0 +1,16 @@
+Moments of modular fractions and the Brun–Titchmarsh inequality for almost all moduli
+Brice Pouly. Original paper, version 1 (CC BY 4.0)
+https://doi.org/10.5281/zenodo.25584766
+https://hexagonmath.org/2612.06898v1
+
+New Lean code is licensed under Apache-2.0.
+The formalization was prepared with substantial assistance from OpenAI Codex (GPT-6).
+Dependencies retain their licenses and authorship.
+
+ModularFractions/Seed.lean
+Brice Pouly, Axes.lean (2026), CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://github.com/Vulkin-prog/liouville-chowla-c0/blob/2e8f72add54e0550f5acc2579957d4a06749bdf9/recherche/axes/Axes.lean
+The initial checks are adapted to the Lean 4.37.1 module system.
+The original attribution and scope statement are preserved.
+The diagnostic commands are kept outside the proof library.
