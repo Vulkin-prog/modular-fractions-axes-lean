@@ -35,4 +35,6 @@ An open section may contain checked intermediate results. Its full statement is 
 - [HarmonicComparison](../ModularFractions/HarmonicComparison.lean) proves both forms of (harm). [DivisorSwitch](../ModularFractions/DivisorSwitch.lean) performs the exact divisor involution and bounds the remaining difference.
 - [RadiusCost](../ModularFractions/RadiusCost.lean) and [SwitchLoss](../ModularFractions/SwitchLoss.lean) prove (errd) and (errq) with explicit factors. [WeightedSwitch](../ModularFractions/WeightedSwitch.lean) derives `Shape.weighted_switch` with an arbitrary positive exponent, uniform over the original domain.
 
-Lemmas 5.1, 5.2 and 7.1 and the complementary-divisor step in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open.
+- [PairCharacter](../ModularFractions/PairCharacter.lean), [EdgeFactors](../ModularFractions/EdgeFactors.lean) and [Decoupling](../ModularFractions/Decoupling.lean) separate the pairs in §6 via `pair_average`, `rowFactor_bound` and `remove_pairs`.
+
+Lemmas 5.1, 5.2 and 7.1, the complementary-divisor step and the pair separation in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open.

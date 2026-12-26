@@ -6,3 +6,4 @@ public import ModularFractions.TwoSums
 public import ModularFractions.Proximity
 public import ModularFractions.Shrink
 public import ModularFractions.WeightedSwitch
+public import ModularFractions.Decoupling
