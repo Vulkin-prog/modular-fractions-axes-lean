@@ -27,4 +27,11 @@ The step from (K) to (shrunk) holds for any finite set of positive moduli, arbit
 - Use $H'=\max(1,H/f)$ also for $f>H$, where the restricted rows vanish. This replaces a sum depending on the support by the full divisor sum. The inequalities for $Y'$, $H'/Z'$ and the moment budget continue to hold.
 - Jensen's finite power inequality followed by integration gives the exact factor $\tau(r)$. The proof only needs roughness for the shortened rows. The stated result follows from roughness of the original rows. No minimality or attainment of $K$ is used. Proving (K) with a bounded constant remains part of Proposition 4.1.
 
-Lemmas 5.1, 5.2 and 7.1 are proved. The analytic moment, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §§5–6 · Summing the cost of the missing residue
+
+- The harmonic estimate works with a continuously differentiable cutoff. A uniform Riemann sum estimate followed by Möbius inversion treats every scale. The coefficient is identified by evaluating a constant test function at a mesh whose denominator equals the full product. This avoids a separate Euler product computation. The change of variable for the reciprocal cutoff is performed on a compact interval away from zero.
+- For a nonzero signed numerator the sign of the new divisor is forced. Keeping its absolute value converts the weight to the reciprocal cutoff and leaves both removed zero residues explicit. The orthogonality identity allows a nonunit additive argument.
+- A telescoping kernel with weights $1/i-1/(i+1)$ controls the singular sum over all lists, including repeated denominators and zero numerators. It also covers $U<1$ without a separate bound. The weighted comparison requires primitivity and pairwise coprimality only on the support of the multiplying weight. It holds for arbitrary bounded complex weights there.
+- The result controls the difference of the two sums in §6. The estimate for the new sum and its use in the full moment remain to be proved.
+
+Lemmas 5.1, 5.2 and 7.1 and the complementary-divisor step in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

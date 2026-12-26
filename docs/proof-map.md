@@ -10,7 +10,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 3 | Comparison with earlier estimates | Supporting argument | Open |
 | 4 | A real frequency in the moment | `prop:real` | Open |
 | 5 | Two bounds from geometric sums | `lem:point`, `lem:near` | 5.1 and 5.2 proved |
-| 6 | The complementary modulus | `prop:coprime` | Open |
+| 6 | The complementary modulus | `prop:coprime` | Divisor switch proved, estimate open |
 | 7 | Denominators with a common prime | `lem:shrink` | 7.1 proved, remaining induction open |
 | 8 | Taking both maxima before averaging | Supporting argument | Open |
 | 9 | A bilinear remainder in an arithmetic progression | `th:bilin` | Open |
@@ -31,4 +31,8 @@ An open section may contain checked intermediate results. Its full statement is 
 - [Residues](../ModularFractions/Residues.lean), [RowChange](../ModularFractions/RowChange.lean) and [PowerChange](../ModularFractions/PowerChange.lean) verify the residue permutation and the exact sum, including the Möbius coefficients.
 - [Average](../ModularFractions/Average.lean), [Budget](../ModularFractions/Budget.lean) and [Shrink](../ModularFractions/Shrink.lean) prove Lemma 7.1 as `shrink`. The premise `NormBound` is the same-order assumption (K) from this lemma.
 
-Lemmas 5.1, 5.2 and 7.1 are proved. The analytic moment, sieve input and estimates for prime counts remain open.
+- [FractionProduct](../ModularFractions/FractionProduct.lean), [FractionScale](../ModularFractions/FractionScale.lean) and [NonzeroOrthogonality](../ModularFractions/NonzeroOrthogonality.lean) give the numerator identities and the local factors of (firstzero) and (secondzero).
+- [HarmonicComparison](../ModularFractions/HarmonicComparison.lean) proves both forms of (harm). [DivisorSwitch](../ModularFractions/DivisorSwitch.lean) performs the exact divisor involution and bounds the remaining difference.
+- [RadiusCost](../ModularFractions/RadiusCost.lean) and [SwitchLoss](../ModularFractions/SwitchLoss.lean) prove (errd) and (errq) with explicit factors. [WeightedSwitch](../ModularFractions/WeightedSwitch.lean) derives `Shape.weighted_switch` with an arbitrary positive exponent, uniform over the original domain.
+
+Lemmas 5.1, 5.2 and 7.1 and the complementary-divisor step in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open.
