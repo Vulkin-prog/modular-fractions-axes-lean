@@ -19,4 +19,12 @@ is at least $M^2/4$ whenever $|y|\le1/L$. All terms then have real part at least
 
 This replaces the integral against a smooth autocorrelation for (near). It allows arbitrary translates of the integer intervals and any positive number of fractions. The original form with real intervals contained in $[-H,H]$ and at least two entries is a separate corollary. No change of the hypotheses in the published statement is required.
 
-Lemmas 5.1 and 5.2 are proved. The analytic moment, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §7 · Shortening
+
+The step from (K) to (shrunk) holds for any finite set of positive moduli, arbitrary nonnegative modulus weights and any finite positive measure in the real variable. In particular the weights and the measure are unchanged in the shortening. The norm is the real root of the sum of integrals of the appropriate powers. Integrability is established in the proof.
+
+- Use Bézout's identity to permute the nonzero residues by $xf\overline r$ when $r$ is coprime to the modulus. The other moduli have zero contribution before the comparison.
+- Use $H'=\max(1,H/f)$ also for $f>H$, where the restricted rows vanish. This replaces a sum depending on the support by the full divisor sum. The inequalities for $Y'$, $H'/Z'$ and the moment budget continue to hold.
+- Jensen's finite power inequality followed by integration gives the exact factor $\tau(r)$. The proof only needs roughness for the shortened rows. The stated result follows from roughness of the original rows. No minimality or attainment of $K$ is used. Proving (K) with a bounded constant remains part of Proposition 4.1.
+
+Lemmas 5.1, 5.2 and 7.1 are proved. The analytic moment, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

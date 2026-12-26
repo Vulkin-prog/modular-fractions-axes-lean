@@ -4,3 +4,4 @@ public import ModularFractions.Seed
 public import ModularFractions.Choice
 public import ModularFractions.TwoSums
 public import ModularFractions.Proximity
+public import ModularFractions.Shrink

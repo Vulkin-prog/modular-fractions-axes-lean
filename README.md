@@ -8,7 +8,7 @@ PDF SHA-256 · `7a867ae10faac00f3c518fa91c85f0799c444a3d8fa753f62b90ebfff9edbcc9
 
 The formalization targets the hybrid even moments with a real frequency, the bilinear progression remainder, and the two uniform sieve bounds.
 
-Lemmas 5.1 and 5.2 are proved. The analytic moment, sieve input and estimates for prime counts remain open. No Palomar submission has been made for this work.
+Lemmas 5.1, 5.2 and 7.1 are proved. The analytic moment, sieve input and estimates for prime counts remain open. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 
