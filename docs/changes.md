@@ -146,4 +146,8 @@ The residue `a/m` is injective for `1 ≤ m < q` coprime to `q` whenever `a` is 
 
 Write `R = X/(QMN)` on the current block. For `w ≤ 4R` use the unit counting error. Otherwise take `l = ⌈w²/R⌉`. Squaring the grid cost and multiplying by its frequency width gives an upper bound of `2430² (p+1)^5 w^6 R`. The available power saving covers this cost and the target factor `1/w` if `X^ε w^(8k) ≤ U^(k−1)` with `U` the input saving on `M`. The argument uses real suprema, including a proof of boundedness. No assumption of attainment in the real endpoint is required.
 
-Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §9 · Theorem 9.1 and the saving exponent
+
+The grid proof gives every `0 < c < σ(k−1)/(8k)` in place of `c = σ/200`, for fixed `k ≥ 2`. In particular `σ/17` works for every such `k`. Choose an intermediate exponent `η` strictly above `c` and below that threshold. Use `w = ⌊X^η⌋` and a fixed kernel order `p+1` with `η(p+1) ≥ 4`. A sufficiently small moment loss `ε > 0` has `ε + 8kη ≤ σ(k−1)`. The remaining two dyadic logarithms are absorbed by `X^(η−c)`. Both the original exponent and the whole open range are checked with the original constraints on `M,N,Q`. No claim of optimality is made.
+
+Theorem 2.1, Propositions 4.1 and 6.1, Lemmas 5.1, 5.2 and 7.1 and Theorem 9.1 are proved. Theorems 1.1 and 1.2 on prime counts and sifted integers remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

@@ -91,4 +91,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [BlockLength](../ModularFractions/BlockLength.lean), [BlockMesh](../ModularFractions/BlockMesh.lean), [MeshSaving](../ModularFractions/MeshSaving.lean), [IntervalSup](../ModularFractions/IntervalSup.lean) and [BlockSums](../ModularFractions/BlockSums.lean) choose the number of grid points. They control the actual supremum over all real endpoints and denominator subintervals on each block.
 
-Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open.
+- [DyadicBlocks](../ModularFractions/DyadicBlocks.lean), [JointBlocks](../ModularFractions/JointBlocks.lean) and [ClassMaximum](../ModularFractions/ClassMaximum.lean) reassemble the full range including `m=n=1`. The supremum over all real endpoints and subintervals lies inside the `m` sum. The maximum over reduced classes lies outside it.
+- [SmoothingExponent](../ModularFractions/SmoothingExponent.lean), [SavingRange](../ModularFractions/SavingRange.lean) and [ProgressionMoment](../ModularFractions/ProgressionMoment.lean) give `Bilinear.bilinear_progressions` (Theorem 9.1) and `Bilinear.bilinear_saving` (the stronger exponent).
+
+Theorem 2.1, Propositions 4.1 and 6.1, Lemmas 5.1, 5.2 and 7.1 and Theorem 9.1 are proved. Theorems 1.1 and 1.2 on prime counts and sifted integers remain open.

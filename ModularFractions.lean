@@ -33,3 +33,4 @@ public import ModularFractions.GridSum
 public import ModularFractions.BlockDiscrepancy
 public import ModularFractions.SamplePower
 public import ModularFractions.BlockSums
+public import ModularFractions.ProgressionMoment
