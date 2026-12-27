@@ -166,4 +166,10 @@ The finite split gives a direct alternative to importing the bilinear version of
 
 For each word the two factor lists determine the original divisor uniquely. The suffix of small primes is recovered by concatenation. Its Rosser tests reduce to two maxima, one for each list, with the parity of the first list selecting the parity on the second. There is no truncation of the suffix and no averaging over the level. Squarefreeness supplies the identity for the Möbius sign. Applying the bilinear theorem to each separated term gives a nonnegative function of the modulus alone which majorizes the absolute signed error simultaneously for every reduced class and every endpoint in `[0,X]`. Its dyadic sum is eventually at most `X^(1-c)` for any fixed `0<c<σ(k−1)/(8k)` in the bilinear window, subject to `Rosser.Room`. These are statements about the remainder. The main terms still require a separate calculation.
 
+## §10 · Main terms and endpoints
+
+At level `y=X^b`, use the upper sieve with cutoff `X^(b/3)`. The value at ratio three yields exactly the same leading coefficient `2/b`. For the lower bound the formula `(2/b) log(b/a−1)` holds throughout `2 ≤ b/a ≤ 4`. The uniform calculation retains the finite product over divisors `p|q` with `p≥X^a`. Its distance from one is at most the number of these primes divided by `X^a`, and the number is bounded in terms of `a>0` alone for `q≤2X`.
+
+The exact count on `(u,v]` is compared with the required count on any set between `(u,v)` and `[u,v]`. On the upper side one may have to add the left endpoint and the unique possible prime below the cutoff in that class. On the lower side one may have to remove the right endpoint and the integer one. These give separate additive costs of at most two, also when the class is specified by a noncanonical natural representative.
+
 Theorem 2.1, Propositions 4.1 and 6.1, Lemmas 5.1, 5.2 and 7.1 and Theorem 9.1 are proved. Theorems 1.1 and 1.2 on prime counts and sifted integers remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

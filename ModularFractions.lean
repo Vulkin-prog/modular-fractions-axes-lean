@@ -40,3 +40,4 @@ public import ModularFractions.IwaniecLinearSieve.EulerGamma.LemmaFive
 public import ModularFractions.PrimeSplit
 public import ModularFractions.SeparationRules
 public import ModularFractions.RosserSaving
+public import ModularFractions.JointExcess
