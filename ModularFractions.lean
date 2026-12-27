@@ -23,3 +23,4 @@ public import ModularFractions.HybridMoment
 public import ModularFractions.TreeCover
 public import ModularFractions.CommonSigns
 public import ModularFractions.DenominatorBlocks
+public import ModularFractions.Side

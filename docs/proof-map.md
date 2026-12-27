@@ -70,4 +70,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [MaximalGrid](../ModularFractions/MaximalGrid.lean) proves a general moment inequality for an interval chosen separately at each pair of indices. [DenominatorBlocks](../ModularFractions/DenominatorBlocks.lean) applies it with the common signs to obtain `Maxima.denominator_max` at any positive order and with the short-row budget.
 
+- [IntervalVariation](../ModularFractions/IntervalVariation.lean) proves that restriction to a single interval preserves the original variation bound. [Panels](../ModularFractions/Panels.lean) and [Side](../ModularFractions/Side.lean) apply this to the signed cells, including the identity with the original clipped sums.
+
 Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open.
