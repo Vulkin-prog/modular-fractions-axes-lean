@@ -38,4 +38,10 @@ The step from (K) to (shrunk) holds for any finite set of positive moduli, arbit
 
 The averaging over random signs in (signpair) can be replaced by an explicit average over one residue for each unordered pair of rows. Choose any integer $M>2N$. For an edge $i<j$, use additive characters of opposite signs on the two divisor sums, retaining the Möbius factor at $i$. Orthogonality then forces the two divisors to agree as integers, since both are strictly less than $M$. The row multiplier has size at most $\tau(n)^{s-1}$. The formula applies to any function of the entire list, even if some denominators coincide. No extra independence premise or constant is needed.
 
-Lemmas 5.1, 5.2 and 7.1, the complementary-divisor step and the pair separation in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §6 · Uniform Fourier separation
+
+For the auxiliary variables $z=Sy$ and $l=\log(P/N^s)$ take the compact family with parameters $(-T/S,U/(dS))$. The second parameter stays bounded away from zero even when $d$ is negative. A smooth bump in $l$ and the support of $W$ now confine both variables to a single rectangle. Fubini gives either order of the two one-dimensional transforms. Decay of order $2j$ in each variable taken separately implies a product of two bounds of order $j$. This also proves absolute integrability for the inversion. Changing $u$ to $t/S$ gives exactly the factor $1/S$ of (ftswitch).
+
+The original support can have gaps. The interval hull of each nonzero row preserves its diameter, whereas the primitive restriction stays in the weight. The identity $W(|x|)=W(x)+W(-x)$ lets the two signs use a common finite range before we separate the rows. The list formulas still hold on added lists with noncoprime denominators. No new divisor switch is applied to those lists.
+
+Lemmas 5.1, 5.2 and 7.1, the complementary-divisor step, uniform Fourier separation and the row expansion in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
