@@ -172,4 +172,16 @@ At level `y=X^b`, use the upper sieve with cutoff `X^(b/3)`. The value at ratio 
 
 The exact count on `(u,v]` is compared with the required count on any set between `(u,v)` and `[u,v]`. On the upper side one may have to add the left endpoint and the unique possible prime below the cutoff in that class. On the lower side one may have to remove the right endpoint and the integer one. These give separate additive costs of at most two, also when the class is specified by a noncanonical natural representative.
 
-Theorem 2.1, Propositions 4.1 and 6.1, Lemmas 5.1, 5.2 and 7.1 and Theorem 9.1 are proved. Theorems 1.1 and 1.2 on prime counts and sifted integers remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §§1 and 10 · A wider range in Theorem 1.2 and a quantitative choice
+
+Both the prime and rough-number bounds hold outside one set of at most `8 Q X^(−δ)` moduli. The same proof allows `D/4 ≤ z < D/2` in Theorem 1.2 with the same expression for the lower coefficient, where `D=μ+ν`. Indeed, after replacing `D` by a slightly smaller `b>2z`, the ratio `b/z` is still at most four, the end of the first formula for the lower sieve function.
+
+One can also keep `b` fixed and specify the saving. Take `0<b<D`, `b/4≤z≤b/2` and any
+`0<δ<(k−1) min(μ,D−b)/(16k)`.
+The two coefficients are then `2/b+ε` and `(2/b) log(b/z−1)−ε`. This uses `M=X^(μ−σ)`, `N=X^ν` and `T=X^(D−b−σ)`, where `16kδ/(k−1)<σ<min(μ,D−b)`. The savings for the bilinear estimate and the split are distinct. See `BrunTitchmarsh.tradeoff`.
+
+The gap in the level comparison factors as
+`(ω(k+2)−k)(k+1−ω(k+3)) / (k(k−1)(4−6(1−ω)))`.
+This replaces the appeal to convexity by a finite identity and also gives the precise equality cases. The optimum is compared with every integral moment order `2j` for `j≥2`.
+
+All nine numbered results are proved in Lean 4.37.1. The proof of the two sieve bounds uses the Rosser sieve and exact separation of its remainder. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
