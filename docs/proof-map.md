@@ -111,4 +111,6 @@ Each of the nine numbered statements has a proof. The links below also cover the
 - [IntervalExcess](../ModularFractions/IntervalExcess.lean) gives the all-interval excess estimate. [PrimeModuli](../ModularFractions/PrimeModuli.lean) compares the exception count with the prime moduli in the same block. [NumericalValues](../ModularFractions/NumericalValues.lean) and [FewFactors](../ModularFractions/FewFactors.lean) cover Table 1, the strict decimals and the possible cube at the endpoint.
 - [CutoffCover](../ModularFractions/CutoffCover.lean), [CommonSet](../ModularFractions/CommonSet.lean) and [UniformRough](../ModularFractions/UniformRough.lean) prove the simultaneous extension in `BrunTitchmarsh.uniform`.
 
+- [IntroSamples](../ModularFractions/IntroSamples.lean) treats the §2 sampling estimate for all admissible arrays and checks the ratio of powers used to choose the level. [PulseRows](../ModularFractions/PulseRows.lean) gives the example with independent windows and [ZeroExample](../ModularFractions/ZeroExample.lean) proves the lower bound for the omitted residue and the numerical divisor example.
+
 All nine numbered results are proved in Lean 4.37.1. The proof of the two sieve bounds uses the Rosser sieve and exact separation of its remainder.

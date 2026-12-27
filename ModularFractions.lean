@@ -47,3 +47,5 @@ public import ModularFractions.UniformRough
 public import ModularFractions.PrimeModuli
 public import ModularFractions.NumericalValues
 public import ModularFractions.FewFactors
+public import ModularFractions.IntroSamples
+public import ModularFractions.ZeroExample
