@@ -138,4 +138,8 @@ For each grid index the condition on `u/n` cuts an initial segment out of the de
 
 For real numbers `v−D ≤ f ≤ u+D` one has `|f−u| ≤ u−v+3D`. The two common rows for `β` and `|β|` therefore suffice for arbitrary bounded complex coefficients. The count equals the cardinality of an explicit finite set of positive integers in the progression, including the upper endpoint. The factor `1_{(mn,q)=1}` is built into the remainder, so this also proves vanishing when `m` shares a factor with `q`.
 
+## §9 · Sampling at the reduced class
+
+The residue `a/m` is injective for `1 ≤ m < q` coprime to `q` whenever `a` is reduced. The proof uses the full set of nonzero residues on the large-sieve side. The two factors of `Q` in the resulting power bound come from the weight `1/q` and the simplification `Q+N^(2k)/Q ≤ 2Q`.
+
 Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
