@@ -160,4 +160,10 @@ The ordinary Rosser supports admit a deterministic split when the two length bou
 
 A finite Fourier identity separates equality at cost one. Integer comparison then costs one per binary digit. Ranking the possible keys permits arbitrary real comparisons without a separation hypothesis. The coefficients in these identities may be complex. The aim is to feed the resulting logarithmic losses into the power saving of §9.
 
+## §10 · Exact separation of the Rosser remainder
+
+The finite split gives a direct alternative to importing the bilinear version of the 1980 sieve. For a fixed integer `l` with `T^l > y`, the extra cost is at most the number of binary words of length at most `l` times `(2+2 log X)^(31+6l)`. This crude upper bound on the sum of absolute coefficients is sufficient because Theorem 9.1 saves a power. It is independent of the number of terms in the representation.
+
+For each word the two factor lists determine the original divisor uniquely. The suffix of small primes is recovered by concatenation. Its Rosser tests reduce to two maxima, one for each list, with the parity of the first list selecting the parity on the second. There is no truncation of the suffix and no averaging over the level. Squarefreeness supplies the identity for the Möbius sign. Applying the bilinear theorem to each separated term gives a nonnegative function of the modulus alone which majorizes the absolute signed error simultaneously for every reduced class and every endpoint in `[0,X]`. Its dyadic sum is eventually at most `X^(1-c)` for any fixed `0<c<σ(k−1)/(8k)` in the bilinear window, subject to `Rosser.Room`. These are statements about the remainder. The main terms still require a separate calculation.
+
 Theorem 2.1, Propositions 4.1 and 6.1, Lemmas 5.1, 5.2 and 7.1 and Theorem 9.1 are proved. Theorems 1.1 and 1.2 on prime counts and sifted integers remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
