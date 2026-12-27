@@ -68,4 +68,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [Reproduce](../ModularFractions/Reproduce.lean), [Trace](../ModularFractions/Trace.lean) and [Total](../ModularFractions/Total.lean) recover the bound at zero real frequency in §8. [CommonSigns](../ModularFractions/CommonSigns.lean) obtains one choice of signs for all residues by successive applications of the parallelogram identity. [TreeGrid](../ModularFractions/TreeGrid.lean) and [TreeCover](../ModularFractions/TreeCover.lean) adapt the binary grid of the Numerators project to both axes.
 
+- [MaximalGrid](../ModularFractions/MaximalGrid.lean) proves a general moment inequality for an interval chosen separately at each pair of indices. [DenominatorBlocks](../ModularFractions/DenominatorBlocks.lean) applies it with the common signs to obtain `Maxima.denominator_max` at any positive order and with the short-row budget.
+
 Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open.

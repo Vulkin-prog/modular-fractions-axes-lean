@@ -102,4 +102,8 @@ The zero-frequency estimate uses the fourth-power decay weight already available
 2(|u|^(2k) + |v|^(2k)) ≤ |u+v|^(2k) + |u−v|^(2k).
 After aggregation, choose the better sign. This choice is common to all moduli and all residues, so the resulting rows are admissible. There is no need to construct independent random signs.
 
+## §8 · Denominator maximum
+
+The full level costs no extra factor. The selected interval may vary with the modulus and residue. Bounding the loss for the levels by a small power of the scale gives the same short-row budget as at frequency zero.
+
 Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
