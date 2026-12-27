@@ -25,3 +25,4 @@ public import ModularFractions.CommonSigns
 public import ModularFractions.DenominatorBlocks
 public import ModularFractions.Side
 public import ModularFractions.ReducedMaxima
+public import ModularFractions.Unreduced

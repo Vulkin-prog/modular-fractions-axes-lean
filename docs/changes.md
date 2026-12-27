@@ -114,4 +114,8 @@ In the v1 proof a restriction to an interval costs at most a factor three in var
 
 The proof for reduced fractions first keeps the loss as a small power of 3 + Q + H + N. This removes the need to compare N with Q at this stage. At k = 1 it permits any one common numerator interval, since clipping to that interval preserves variation.
 
+## §8 · Independent signs in the two intervals
+
+The full result, with a small power of 3 + Q + H + N, permits separate numerator and denominator intervals on the positive and negative sides of the numerator. Each interval can depend on the pair (q,x). At order two the two numerator intervals must each be common to all indices. The restriction N ≤ Q is unnecessary with this scale. The standard parameter range recovers the original Q^ε form.
+
 Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
