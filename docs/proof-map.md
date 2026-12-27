@@ -72,4 +72,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [IntervalVariation](../ModularFractions/IntervalVariation.lean) proves that restriction to a single interval preserves the original variation bound. [Panels](../ModularFractions/Panels.lean) and [Side](../ModularFractions/Side.lean) apply this to the signed cells, including the identity with the original clipped sums.
 
+- [LevelBudget](../ModularFractions/LevelBudget.lean), [NumeratorLevel](../ModularFractions/NumeratorLevel.lean) and [ReducedMaxima](../ModularFractions/ReducedMaxima.lean) establish the reduced, one-sign part of the maximal theorem. `Maxima.reduced_max` allows arbitrary denominators with N ≥ H ≥ 1 and Q ≥ 1/2 if the epsilon loss is charged to 3 + Q + H + N.
+
 Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open.

@@ -110,4 +110,8 @@ The full level costs no extra factor. The selected interval may vary with the mo
 
 In the v1 proof a restriction to an interval costs at most a factor three in variation. For each finitely supported row, the clipped sequence is the original sequence sampled along a nondecreasing map. Map every integer to itself inside the interval. Below and above, choose fixed indices beyond the support, one on either side. Each new difference is a sum of old differences over an interval disjoint from all the others. Both the supremum and total variation are nonincreasing. The best factor is one, with equality when the interval already contains the support.
 
+## §8 · The reduced estimate beyond the comparison N ≤ Q
+
+The proof for reduced fractions first keeps the loss as a small power of 3 + Q + H + N. This removes the need to compare N with Q at this stage. At k = 1 it permits any one common numerator interval, since clipping to that interval preserves variation.
+
 Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
