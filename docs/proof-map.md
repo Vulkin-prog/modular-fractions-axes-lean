@@ -78,4 +78,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - **Theorem 2.1.** [SignedIntervals](../ModularFractions/SignedIntervals.lean), [Rectangles](../ModularFractions/Rectangles.lean) and [Peak](../ModularFractions/Peak.lean) realize the supremum by finite interval choices made separately at each (q,x). [Endpoint](../ModularFractions/Endpoint.lean) treats the optional left endpoint. [ModularMoment](../ModularFractions/ModularMoment.lean) gives `Maxima.modular_moment` and `Maxima.modular_moment_closed`, including k = 1 with the denominator maximum only.
 
+- [Powers](../ModularFractions/Powers.lean), [LatticeMass](../ModularFractions/LatticeMass.lean) and [LatticeTail](../ModularFractions/LatticeTail.lean) expand a power of a geometric sum on a finite cyclic grid. Its mass is constant and positive, and each summand away from the central cell is small.
+- [LatticeCells](../ModularFractions/LatticeCells.lean), [LatticeCover](../ModularFractions/LatticeCover.lean), [LatticeSqueeze](../ModularFractions/LatticeSqueeze.lean) and [FiniteEnvelope](../ModularFractions/FiniteEnvelope.lean) sandwich the discrepancy of an arbitrary half-open interval between two centered sums on this grid (`Bilinear.Accurate.envelope`).
+
 Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open.

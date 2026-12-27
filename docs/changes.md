@@ -122,4 +122,8 @@ The full result, with a small power of 3 + Q + H + N, permits separate numerator
 
 The optional row n = N can be separated before the estimate. Its absolute value is at most 3H, and its moment contributes at most 2Q(3H)^(2k). This is within the stated bound because H ≤ N. Both conventions and the k = 1 restriction have been checked.
 
+## §9 · A finite approximation of the counting function
+
+For an interval of length `y` with `0 ≤ y ≤ X`, write `C` for the number of shifts `s ∈ ℤ` with `0 < x+s ≤ y`. On a grid of size `b = (p+1)l`, normalize the `2(p+1)`-th power of a geometric sum to have total mass one. Add or remove `w` cells at each end of the grid interval. If `(p+1)² ≤ w`, `2w ≤ b ≤ X` and `2X³ ≤ w^(p+1)`, the two centered sums bracket `C-y` up to `4w/b` on each side. The proof uses disjoint half-open cells and applies even when either endpoint is integral. This is the first step of a finite alternative to the transformations of §9.
+
 Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
