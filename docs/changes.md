@@ -118,4 +118,8 @@ The proof for reduced fractions first keeps the loss as a small power of 3 + Q +
 
 The full result, with a small power of 3 + Q + H + N, permits separate numerator and denominator intervals on the positive and negative sides of the numerator. Each interval can depend on the pair (q,x). At order two the two numerator intervals must each be common to all indices. The restriction N ≤ Q is unnecessary with this scale. The standard parameter range recovers the original Q^ε form.
 
-Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §2 · Left endpoint
+
+The optional row n = N can be separated before the estimate. Its absolute value is at most 3H, and its moment contributes at most 2Q(3H)^(2k). This is within the stated bound because H ≤ N. Both conventions and the k = 1 restriction have been checked.
+
+Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

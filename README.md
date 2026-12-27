@@ -8,7 +8,7 @@ PDF SHA-256 · `7a867ae10faac00f3c518fa91c85f0799c444a3d8fa753f62b90ebfff9edbcc9
 
 The formalization targets the hybrid even moments with a real frequency, the bilinear progression remainder, and the two uniform sieve bounds.
 
-Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open. No Palomar submission has been made for this work.
+Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open. No Palomar submission has been made for this work.
 
 [Proof map](docs/proof-map.md) · [Changes and limitations](docs/changes.md) · [Credits and licensing](NOTICE)
 

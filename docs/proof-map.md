@@ -76,4 +76,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [Contract](../ModularFractions/Contract.lean), [CommonDivisor](../ModularFractions/CommonDivisor.lean), [SplitGCD](../ModularFractions/SplitGCD.lean), [DivisorCost](../ModularFractions/DivisorCost.lean), [TotalPower](../ModularFractions/TotalPower.lean) and [Unreduced](../ModularFractions/Unreduced.lean) remove the coprimality condition between numerator and denominator. `Maxima.pair_max` permits independent choices on the two signs.
 
-Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open.
+- **Theorem 2.1.** [SignedIntervals](../ModularFractions/SignedIntervals.lean), [Rectangles](../ModularFractions/Rectangles.lean) and [Peak](../ModularFractions/Peak.lean) realize the supremum by finite interval choices made separately at each (q,x). [Endpoint](../ModularFractions/Endpoint.lean) treats the optional left endpoint. [ModularMoment](../ModularFractions/ModularMoment.lean) gives `Maxima.modular_moment` and `Maxima.modular_moment_closed`, including k = 1 with the denominator maximum only.
+
+Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open.
