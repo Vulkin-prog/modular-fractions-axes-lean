@@ -9,3 +9,4 @@ public import ModularFractions.WeightedSwitch
 public import ModularFractions.Decoupling
 public import ModularFractions.ListPhase
 public import ModularFractions.ListOrder
+public import ModularFractions.BlockControl

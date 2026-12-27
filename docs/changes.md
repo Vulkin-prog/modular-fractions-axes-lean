@@ -48,4 +48,8 @@ The original support can have gaps. The interval hull of each nonzero row preser
 
 The integration argument first uses only finiteness of the frequency measure and its characteristic function. This makes the contribution of the lists with a shared denominator factor explicit and keeps it unchanged through the switch. Conjugation of a row sends each difference at $j$ to a conjugate difference in reverse order at $-j-1$. There is no cost in variation. Interchanging the inverse Fourier integrals with the finite expansion uses the integrability of each slice established in the inversion proof.
 
+## §6 · Positive integral over each block
+
+Take the ceiling of the binary logarithm of each positive modulus, beginning with index zero at modulus one. The final block may stop before its upper endpoint. The comparison with the positive integral holds for any subset of a block. Integrability is established before interchanging sums and integrals. The two signs are combined only after the estimate at fixed Mellin frequency. This permits signed and complex coefficients in each arithmetic row.
+
 Lemmas 5.1, 5.2 and 7.1, the expansion of the smooth moment and the reduction to separate rows in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
