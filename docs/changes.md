@@ -126,4 +126,12 @@ The optional row n = N can be separated before the estimate. Its absolute value 
 
 For an interval of length `y` with `0 ≤ y ≤ X`, write `C` for the number of shifts `s ∈ ℤ` with `0 < x+s ≤ y`. On a grid of size `b = (p+1)l`, normalize the `2(p+1)`-th power of a geometric sum to have total mass one. Add or remove `w` cells at each end of the grid interval. If `(p+1)² ≤ w`, `2w ≤ b ≤ X` and `2X³ ≤ w^(p+1)`, the two centered sums bracket `C-y` up to `4w/b` on each side. The proof uses disjoint half-open cells and applies even when either endpoint is integral. This is the first step of a finite alternative to the transformations of §9.
 
+## §9 · Common rows for the grid
+
+In the finite expansion leave a single numerator variable free. It runs over consecutive frequencies, including a possible zero that disappears on centering. The row equals `β n / 5` for `0 < |h| ≤ b` and zero elsewhere. Four jumps and the supremum cost at most one. Partial summation absorbs the phase of a grid translation using the same closed maximum for every grid point. At index `s` the resulting factor is at most `5(1+8|s|)/l`.
+
+## §9 · The moving upper endpoint
+
+For each grid index the condition on `u/n` cuts an initial segment out of the denominator interval. Thus summation in the opposite order works uniformly in the choice of the endpoint. If `u ≤ R N` and `bR+w ≤ A`, the total cost per centered grid is at most `135 A²/l` times one and the same maximum for the denominator block.
+
 Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

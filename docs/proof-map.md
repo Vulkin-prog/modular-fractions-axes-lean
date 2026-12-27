@@ -81,4 +81,8 @@ An open section may contain checked intermediate results. Its full statement is 
 - [Powers](../ModularFractions/Powers.lean), [LatticeMass](../ModularFractions/LatticeMass.lean) and [LatticeTail](../ModularFractions/LatticeTail.lean) expand a power of a geometric sum on a finite cyclic grid. Its mass is constant and positive, and each summand away from the central cell is small.
 - [LatticeCells](../ModularFractions/LatticeCells.lean), [LatticeCover](../ModularFractions/LatticeCover.lean), [LatticeSqueeze](../ModularFractions/LatticeSqueeze.lean) and [FiniteEnvelope](../ModularFractions/FiniteEnvelope.lean) sandwich the discrepancy of an arbitrary half-open interval between two centered sums on this grid (`Bilinear.Accurate.envelope`).
 
+- [BalancedGrain](../ModularFractions/BalancedGrain.lean), [PrefixAbel](../ModularFractions/PrefixAbel.lean), [SideRows](../ModularFractions/SideRows.lean), [SidePrefix](../ModularFractions/SidePrefix.lean) and [PointBound](../ModularFractions/PointBound.lean) take out the zero frequency, identify consecutive prefixes, and bound a centered grid component by the closed maximum of Theorem 2.1.
+
+- [PaddedSegment](../ModularFractions/PaddedSegment.lean) and [GridSum](../ModularFractions/GridSum.lean) handle every moving upper endpoint `u/n` for a fixed choice of `u`.
+
 Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open.

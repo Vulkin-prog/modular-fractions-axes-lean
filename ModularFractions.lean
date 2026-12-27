@@ -28,3 +28,5 @@ public import ModularFractions.ReducedMaxima
 public import ModularFractions.Unreduced
 public import ModularFractions.ModularMoment
 public import ModularFractions.FiniteEnvelope
+public import ModularFractions.PointBound
+public import ModularFractions.GridSum
