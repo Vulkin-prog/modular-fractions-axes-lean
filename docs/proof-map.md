@@ -85,4 +85,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [PaddedSegment](../ModularFractions/PaddedSegment.lean) and [GridSum](../ModularFractions/GridSum.lean) handle every moving upper endpoint `u/n` for a fixed choice of `u`.
 
+- [ComplexBracket](../ModularFractions/ComplexBracket.lean), [ShiftError](../ModularFractions/ShiftError.lean), [Progression](../ModularFractions/Progression.lean) and [BlockDiscrepancy](../ModularFractions/BlockDiscrepancy.lean) pass from the real bracket to arbitrary complex weights. `count_progression` gives a bijection with the exact positive multiples in (9.1). `Piece.estimate` controls their weighted discrepancy for fixed `q,m` and variable interval and endpoint.
+
 Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open.
