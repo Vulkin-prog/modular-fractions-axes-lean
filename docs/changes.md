@@ -92,4 +92,8 @@ The starting coefficient may depend on the scale bound. Proposition 6.1 and the 
 
 Dividing by small primes produces the exact finite partition by smooth factors. Both parts, above and below N/Z, admit the same weight r^(−η). For short divisors use the elementary divisor bound with exponent 1/2. For long divisors use r ≤ 2N to pay for r^η from the unused N^η in the cost. Thus only one convergent sum over integers supported on a fixed set of primes is needed. The logarithmic count of smooth integers and the truncation in the real variable can be omitted.
 
-Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §4 · Two weight assumptions can be removed
+
+The final two bounds hold for any nonnegative Schwartz weight with compactly supported Fourier transform. The smooth version works for any nonnegative smooth modulus cutoff supported in a compact subinterval of the positive axis. Neither weight needs a lower bound in these conclusions. The proof uses fixed auxiliary majorants in the induction. In the real variable a normalized bump of integral two supported in [−1/6,1/6] gives the square of a Fourier transform. Plancherel expresses its transform as an autocorrelation, supported in [−1/3,1/3]. The integral is normalized by 1/T exactly as in the paper.
+
+Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

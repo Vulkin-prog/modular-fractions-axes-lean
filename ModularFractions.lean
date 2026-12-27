@@ -19,3 +19,4 @@ public import ModularFractions.SquarePower
 public import ModularFractions.TailAverage
 public import ModularFractions.RoughBound
 public import ModularFractions.Reassemble
+public import ModularFractions.HybridMoment
