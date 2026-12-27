@@ -1,0 +1,111 @@
+version: v0.4
+project:
+  name: Moments of modular fractions and the Brun–Titchmarsh inequality for almost all moduli
+  description: >-
+    For Q = X^ω with 1/2 ≤ ω < 1 and a fixed positive tolerance, a
+    Brun–Titchmarsh bound holds for every reduced residue class and
+    every long subinterval of [0,X] outside a power-saving exceptional
+    set of moduli in (Q,2Q]. The upper coefficient before the tolerance
+    is 2/D, where D is the level chosen by optimizing over the moment
+    order. It is at most 2/(1−ω) − 2/(5ω−1). The same moduli satisfy a
+    lower bound for integers without small prime factors. The proofs use
+    nonzero-residue moments of modular fractions, a bilinear progression
+    estimate and signed Rosser sums. The common exceptional set can be
+    chosen for every roughness exponent in [D/4,D/2].
+  authors:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  responsible_maintainers:
+    - name: Brice Pouly
+      github: Vulkin-prog
+      orcid: "0009-0008-8491-2467"
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT]
+  msc2020: [11N13, 11N35, 11L07]
+sources:
+  - title: Moments of modular fractions and the Brun–Titchmarsh inequality for almost all moduli
+    authors:
+      - name: Brice Pouly
+        github: Vulkin-prog
+        orcid: "0009-0008-8491-2467"
+    id: https://doi.org/10.5281/zenodo.25584766
+    type: paper
+    relationship: formalizes
+    location: >-
+      First edition. Theorems 1.1, 1.2, 2.1 and 9.1, Propositions 4.1
+      and 6.1 and Lemmas 5.1, 5.2 and 7.1.
+    license: CC-BY-4.0
+    note: >-
+      The proof retains the moment induction and replaces the final
+      Poisson approximation by a finite grid. A separate exact
+      decomposition of the Rosser remainder lets the proof use the
+      1971 form of Iwaniec's sieve. The code also gives stronger
+      estimates and an explicit saving at fixed level.
+related_formalizations:
+  - id: https://github.com/jasondavies/iwaniec-linear-sieve/tree/84dfeff69393f31bbdcd126531f0ad8976069dad
+    relationship: adapts
+    note: >-
+      Jason Davies's proof of the linear sieve of 1971. The selected
+      modules were ported to Lean 4.37.1 and the prime number theorem
+      and Mertens inputs were adapted. See NOTICE.
+  - id: https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
+    relationship: builds-on
+    note: Additive characters and the divisor bound.
+  - id: https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af54850a096b06076dcd656c5898155
+    relationship: builds-on
+    note: Ordinary strong prime number theorem.
+  - id: https://github.com/Vulkin-prog/affine-elliott-lean/tree/0ab1014590b54c25ad1ccee5bb29ad43281ac785
+    relationship: adapts
+    note: Mertens estimates from the Erdos970 code. See NOTICE for upstream credit.
+  - id: https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa
+    relationship: adapts
+    note: Binary grids on both axes.
+  - id: https://github.com/Vulkin-prog/two-prime-residues-lean/tree/d10c6c135cae8eb9598592ce1e4bd730a51b7ca0
+    relationship: adapts
+    note: Prime count in a dyadic window.
+  - id: https://github.com/Vulkin-prog/polynomial-prime-visits-lean/tree/27f8eb3963cd3f6253ba80ce924eb694813f1bd9
+    relationship: other
+    note: Adaptation of the comparison and audit scripts.
+automation:
+  methods:
+    - method: agent
+      framework: Codex
+      models: [OpenAI GPT-6]
+      tool_setup: Lean 4.37.1 and Mathlib v4.37.1 at 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf.
+      prompting_notes: >-
+        Brice Pouly requested a complete formalization with one public
+        entry, reuse of available libraries and a record of changes.
+        The agent developed and checked proofs, adapted earlier checks
+        and prepared statements, documentation, tests and metadata.
+  notes: >-
+    The original paper discloses substantial assistance from OpenAI
+    language models in the research and exposition.
+review:
+  status: agent-reviewed
+  notes: >-
+    The agent compared quantifiers, ranges, dependence of constants
+    and normalizations with the first edition, checked the exported
+    types and definitions, and audited transitive proof dependencies.
+    Independent human review of the Lean proofs is not claimed.
+scope: >-
+  The 36 comparison targets cover all nine numbered results, both
+  endpoint conventions for the denominator range, the piecewise
+  optimization, the excess over short and long intervals, the
+  sampling estimate, numerical and endpoint examples and the
+  extensions documented in the proof map. The induction hypotheses
+  of Proposition 6.1 and Lemma 7.1 are explicit. The final moment
+  and sieve theorems have no unproved analytic input. The only
+  permitted axioms are propext, Classical.choice and Quot.sound.
+known_gaps:
+  - >-
+    The upper bound allows an exceptional set of moduli and does
+    not give a two-sided prime number theorem. The lower bound
+    counts rough integers. At the upper endpoint D/2 its relaxed
+    coefficient is nonpositive.
+  - >-
+    The argument proves the needed estimates by a different route
+    in Sections 9 and 10. The full 1980 sieve theorem, historical
+    comparisons and every alternative intermediate step of the
+    informal argument are outside the comparison.

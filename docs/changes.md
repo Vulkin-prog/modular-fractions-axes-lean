@@ -195,3 +195,11 @@ The upper excess on arbitrary intervals follows directly from the signed error m
 The sampling inequality is verified after raising both sides to `2k` with an arbitrary positive loss exponent. This also covers `k=1` under the stated convention on the first maximum. In the example at `N=H=Q^(1/k)`, the zero-residue subsum over primes alone is eventually at least `Q^4/(8·12^(2k) log Q)`. At those parameters the expression multiplying the small power in Theorem 2.1 is exactly `2Q^3`.
 
 All nine numbered results are proved in Lean 4.37.1. The proof of the two sieve bounds uses the Rosser sieve and exact separation of its remainder. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+
+## Independent comparison
+
+The [comparison](statements.md) includes the moment bounds, the bilinear
+estimate, the sieve bounds and consequences. The definition of the
+transform on real Schwartz functions uses the complex Fourier transform
+in both files. Importing the same Mathlib classes for complex scalars gives
+the same elaborated definition before the proofs are compared.

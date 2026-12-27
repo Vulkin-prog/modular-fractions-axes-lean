@@ -55,3 +55,10 @@ See THIRD_PARTY/goldbach-lean/NOTICE in that repository for full credits.
 PrimeModuli adapts the dyadic prime count in PrimeResidues.PrimeWindow.
 Copyright 2026 Brice Pouly. Apache License 2.0.
 https://github.com/Vulkin-prog/two-prime-residues-lean/blob/d10c6c135cae8eb9598592ce1e4bd730a51b7ca0/PrimeResidues/PrimeWindow.lean
+
+The audit scripts and the manual workflow adapt Apache-2.0 material from
+https://github.com/Vulkin-prog/conductor-cutoffs-lean/tree/2295b9417c0064df37517d645bb18add798ca964
+https://github.com/Vulkin-prog/bilinear-sampling-lean/tree/777aaf2d00b02f57bdf23c3f2cc244663a3a67af
+https://github.com/Vulkin-prog/polynomial-prime-visits-lean/tree/27f8eb3963cd3f6253ba80ce924eb694813f1bd9
+The adjustments cover the module names, the comparison map, the
+intermediate results and the dependency audit.

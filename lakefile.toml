@@ -1,6 +1,6 @@
 name = "ModularFractions"
 version = "0.1.0"
-defaultTargets = ["ModularFractions"]
+defaultTargets = ["AxesSolution"]
 
 [[require]]
 name = "mathlib"
@@ -19,4 +19,12 @@ rev = "4efb3b705af54850a096b06076dcd656c5898155"
 
 [[lean_lib]]
 name = "ModularFractions"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "AxesChallenge"
+leanOptions = { autoImplicit = false }
+
+[[lean_lib]]
+name = "AxesSolution"
 leanOptions = { autoImplicit = false }

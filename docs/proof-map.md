@@ -1,7 +1,7 @@
 # Proof map for axes
 
 The table follows the section order and source labels of [the published article](https://doi.org/10.5281/zenodo.25584766).
-Each of the nine numbered statements has a proof. The links below also cover the intermediate reductions and extensions.
+Each of the nine numbered statements has a proof. The [comparison map](statements.md) gives the 36 targets and three further checks. The links below also cover the intermediate reductions and extensions.
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
