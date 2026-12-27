@@ -150,4 +150,8 @@ Write `R = X/(QMN)` on the current block. For `w ≤ 4R` use the unit counting e
 
 The grid proof gives every `0 < c < σ(k−1)/(8k)` in place of `c = σ/200`, for fixed `k ≥ 2`. In particular `σ/17` works for every such `k`. Choose an intermediate exponent `η` strictly above `c` and below that threshold. Use `w = ⌊X^η⌋` and a fixed kernel order `p+1` with `η(p+1) ≥ 4`. A sufficiently small moment loss `ε > 0` has `ε + 8kη ≤ σ(k−1)`. The remaining two dyadic logarithms are absorbed by `X^(η−c)`. Both the original exponent and the whole open range are checked with the original constraints on `M,N,Q`. No claim of optimality is made.
 
+## §10 · Input from Iwaniec (1971)
+
+The inequalities with the full signed sums over the Rosser supports are available for both signs. The main terms can be compared with the case of all primes. The imported results concern the 1971 paper. The form of the error term quoted in the manuscript is from 1980. A separate proof must handle the remainder after the main term has been split off. The pinned Zeta23 and LeanLab dependencies emit deprecation and linter warnings under Lean 4.37.1. The selected port here builds without local warnings.
+
 Theorem 2.1, Propositions 4.1 and 6.1, Lemmas 5.1, 5.2 and 7.1 and Theorem 9.1 are proved. Theorems 1.1 and 1.2 on prime counts and sifted integers remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

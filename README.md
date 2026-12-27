@@ -24,3 +24,5 @@ lake build
 The paper is by Brice Pouly. The Lean proofs were prepared with substantial assistance from OpenAI Codex (GPT-6).
 
 The pinned dependency [PrimeVariance](https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce) supplies the standard additive phase and a bound for the divisor count in positive powers of the argument. These proofs are independent of the zero results in that repository.
+
+The §10 port of [Jason Davies’s formalization of Iwaniec’s 1971 work](https://github.com/jasondavies/iwaniec-linear-sieve/tree/84dfeff69393f31bbdcd126531f0ad8976069dad) uses the ordinary strong prime number theorem from [EHWindows](https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af54850a096b06076dcd656c5898155/LeanLab/PNTPort/StrongPNT) and the proof of Mertens’ product formula from the Elliott repository. The 1971 source supplies the Rosser sieve and its main term. The bilinear treatment of the remainders is developed separately here.

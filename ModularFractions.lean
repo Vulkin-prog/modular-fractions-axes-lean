@@ -34,3 +34,6 @@ public import ModularFractions.BlockDiscrepancy
 public import ModularFractions.SamplePower
 public import ModularFractions.BlockSums
 public import ModularFractions.ProgressionMoment
+public import ModularFractions.IwaniecLinearSieve.General.RosserK
+public import ModularFractions.IwaniecLinearSieve.EulerGamma.TheoremFour
+public import ModularFractions.IwaniecLinearSieve.EulerGamma.LemmaFive

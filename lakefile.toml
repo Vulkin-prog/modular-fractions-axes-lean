@@ -12,6 +12,11 @@ name = "PrimeVariance"
 git = "https://github.com/Vulkin-prog/prime-variance-lean.git"
 rev = "ee507c1dca1c2d8ad825ade691d9069d1abea1ce"
 
+[[require]]
+name = "EHWindows"
+git = "https://github.com/Vulkin-prog/elliott-halberstam-windows-lean.git"
+rev = "4efb3b705af54850a096b06076dcd656c5898155"
+
 [[lean_lib]]
 name = "ModularFractions"
 leanOptions = { autoImplicit = false }

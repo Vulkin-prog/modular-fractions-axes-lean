@@ -94,4 +94,6 @@ An open section may contain checked intermediate results. Its full statement is 
 - [DyadicBlocks](../ModularFractions/DyadicBlocks.lean), [JointBlocks](../ModularFractions/JointBlocks.lean) and [ClassMaximum](../ModularFractions/ClassMaximum.lean) reassemble the full range including `m=n=1`. The supremum over all real endpoints and subintervals lies inside the `m` sum. The maximum over reduced classes lies outside it.
 - [SmoothingExponent](../ModularFractions/SmoothingExponent.lean), [SavingRange](../ModularFractions/SavingRange.lean) and [ProgressionMoment](../ModularFractions/ProgressionMoment.lean) give `Bilinear.bilinear_progressions` (Theorem 9.1) and `Bilinear.bilinear_saving` (the stronger exponent).
 
+- [IwaniecLinearSieve](../ModularFractions/IwaniecLinearSieve) ports the parts of Jason Davies’s formalization needed for the Rosser inequalities, the two main-term comparisons, Theorem 4 of Iwaniec (1971), Mertens’ product formula and the constants in the delay equations. See [NOTICE](../NOTICE) for revisions and credits.
+
 Theorem 2.1, Propositions 4.1 and 6.1, Lemmas 5.1, 5.2 and 7.1 and Theorem 9.1 are proved. Theorems 1.1 and 1.2 on prime counts and sifted integers remain open.

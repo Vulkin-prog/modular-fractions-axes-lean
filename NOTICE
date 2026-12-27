@@ -27,3 +27,27 @@ https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea1
 The grid and the segment predicate are adapted to the positive integers up to
 a real endpoint, for use on the denominator and both numerator axes. No other
 parts of that project are needed here.
+
+ModularFractions/IwaniecLinearSieve (except MertensPort)
+Jason Davies, Iwaniec's linear sieve at the sifting limit and Jacobsthal's problem.
+Apache License 2.0. Selected proof modules from
+https://github.com/jasondavies/iwaniec-linear-sieve/tree/84dfeff69393f31bbdcd126531f0ad8976069dad
+Palomar PALOMAR-2026-10-22-000021. The source credits GPT-6-Astra.
+Adapted to Lean 4.37.1. Module names, imports, compatibility lemmas and
+the connections to the proofs of the strong prime number theorem and
+Mertens' product formula have been updated.
+
+ModularFractions/IwaniecLinearSieve/MertensPort
+Copies of EulerMaclaurin.lean and MertensClassical.lean under Apache-2.0.
+https://github.com/Vulkin-prog/affine-elliott-lean/tree/0ab1014590b54c25ad1ccee5bb29ad43281ac785/PrimeNumberTheoremAnd/Erdos970
+The imports and provenance comments have been adapted for this project.
+PrimeNumberTheoremAnd contributors and OpenAI math, via the patch
+https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/patches/PrimeNumberTheoremAnd-lean4341.patch
+The base revision of PrimeNumberTheoremAnd was c39a751132c88b6e8080b74c74023fd95b3d8be0.
+See the credits and upstream digests in the Elliott repository at THIRD_PARTY/OAI.
+
+The ordinary StrongPNT proof comes from the pinned EHWindows dependency.
+LeanLab is adapted from GoldbachLean. Copyright 2026 Steve Hubbard.
+Includes code by the PrimeNumberTheoremAnd contributors. Apache License 2.0.
+https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af54850a096b06076dcd656c5898155
+See THIRD_PARTY/goldbach-lean/NOTICE in that repository for full credits.
