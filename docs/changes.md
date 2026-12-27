@@ -84,4 +84,8 @@ $s\sqrt V(\sqrt U)^{s-1}\le aU^k+s(s/a)^{s-1}V^k.$
 
 Split each square sum at $R=N/Z$. The same long part bounds both long sums. Jensen and Lemma 7.1 control the two short parts. First choose $a$ small using the total of the convergent series $\sum_r\tau(r)^{s-1}b(r)^2$, then choose $p_0$ using its tail. Each short term costs at most one eighth of the putative bound. This replaces both the Euler product for the nontrivial assignments and the interpolation between orders $2k$ and $2k-2$. It gives a direct linear absorption at order $2k$. Proposition 6.1 still uses the preceding order.
 
+## §7 · Finite descent on the moment coefficient
+
+The starting coefficient may depend on the scale bound. Proposition 6.1 and the long-divisor estimate give a number D independent of that bound. The two short terms send any admissible coefficient L for the full power to D + L/4. Increase the initial estimate to n + 2D + 2 with n a natural number. Each step removes at least one unit of n, down to 2D + 2. This replaces the choice of a least admissible norm constant and leaves the measure and Q,T fixed throughout.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

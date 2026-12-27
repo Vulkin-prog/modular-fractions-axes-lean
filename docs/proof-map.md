@@ -60,4 +60,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [StarSeries](../ModularFractions/StarSeries.lean) proves summability and vanishing tails. [TailPower](../ModularFractions/TailPower.lean), [TailSplit](../ModularFractions/TailSplit.lean), [TailChoice](../ModularFractions/TailChoice.lean) and [TailAverage](../ModularFractions/TailAverage.lean) prove `Shape.Choice.integrate`. This leaves the long-divisor square moment and the pairwise term outside an explicit quarter of the putative bound.
 
+- [Moderate](../ModularFractions/Moderate.lean), [PowerCost](../ModularFractions/PowerCost.lean), [LongMoment](../ModularFractions/LongMoment.lean) and [OneLabel](../ModularFractions/OneLabel.lean) integrate the estimates of §5 under a polynomial moment condition on the averaging measure. [RoughBound](../ModularFractions/RoughBound.lean) closes the induction step on rows with rough denominators, uniformly in the initial scale bound.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open.

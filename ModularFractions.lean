@@ -17,3 +17,4 @@ public import ModularFractions.MarkedVertex
 public import ModularFractions.PairTail
 public import ModularFractions.SquarePower
 public import ModularFractions.TailAverage
+public import ModularFractions.RoughBound
