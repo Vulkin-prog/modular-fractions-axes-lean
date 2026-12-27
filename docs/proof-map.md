@@ -58,4 +58,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [Mean](../ModularFractions/Mean.lean) and [IndependentMean](../ModularFractions/IndependentMean.lean) integrate the difference from the pairwise contribution, with explicit integrability conditions. [Jensen](../ModularFractions/Jensen.lean) and [SquarePower](../ModularFractions/SquarePower.lean) reduce the positive square-function estimates to bounds on the individual moment norms.
 
+- [StarSeries](../ModularFractions/StarSeries.lean) proves summability and vanishing tails. [TailPower](../ModularFractions/TailPower.lean), [TailSplit](../ModularFractions/TailSplit.lean), [TailChoice](../ModularFractions/TailChoice.lean) and [TailAverage](../ModularFractions/TailAverage.lean) prove `Shape.Choice.integrate`. This leaves the long-divisor square moment and the pairwise term outside an explicit quarter of the putative bound.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open.

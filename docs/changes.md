@@ -76,4 +76,12 @@ On each edge the label runs from $1$ to $\lfloor 2N\rfloor$. The Möbius product
 
 For a finite sum $\sum_i w_i f_i$ with $w_i>0$ and $f_i\ge0$, let $c_i>0$ satisfy $\int f_i^k\le H c_i^k$. Apply convexity of $x^k$ to $f_i/c_i$ with weights proportional to $w_i c_i$ and then integrate. This gives $H(\sum_i w_i c_i)^k$ for the moment of the sum. The proof treats an empty set separately. The application takes $c_i=b(i)^2$ from Lemma 7.1.
 
+## §7 · No lower-order square function for the shared terms
+
+Write $s=2k$. Let $U$ be the full square sum, $V$ the one with $r>p_0$. For any $a>0$, either $s\sqrt V\le a\sqrt U$ or $\sqrt U\le(s/a)\sqrt V$. Hence
+
+$s\sqrt V(\sqrt U)^{s-1}\le aU^k+s(s/a)^{s-1}V^k.$
+
+Split each square sum at $R=N/Z$. The same long part bounds both long sums. Jensen and Lemma 7.1 control the two short parts. First choose $a$ small using the total of the convergent series $\sum_r\tau(r)^{s-1}b(r)^2$, then choose $p_0$ using its tail. Each short term costs at most one eighth of the putative bound. This replaces both the Euler product for the nontrivial assignments and the interpolation between orders $2k$ and $2k-2$. It gives a direct linear absorption at order $2k$. Proposition 6.1 still uses the preceding order.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
