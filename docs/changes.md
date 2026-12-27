@@ -52,4 +52,8 @@ The integration argument first uses only finiteness of the frequency measure and
 
 Take the ceiling of the binary logarithm of each positive modulus, beginning with index zero at modulus one. The final block may stop before its upper endpoint. The comparison with the positive integral holds for any subset of a block. Integrability is established before interchanging sums and integrals. The two signs are combined only after the estimate at fixed Mellin frequency. This permits signed and complex coefficients in each arithmetic row.
 
+## §6 · Reducing the exponent without truncating the frequency
+
+Apply Lemma 5.1 at the enlarged scale $Y(1+|u|)$. For an exponent at most one this costs at most $1+|u|$ on each of two factors. Bound the other $2k-2$ factors by the largest modulus to that power, then by the sum of those powers. The weight $(1+|u|)^{-6}$ still leaves $(1+|u|)^{-4}$. This works at $k=1$ as well, even when all row sums vanish. No truncation or estimate for the discarded tail is needed.
+
 Lemmas 5.1, 5.2 and 7.1, the expansion of the smooth moment and the reduction to separate rows in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

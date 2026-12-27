@@ -46,4 +46,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [DyadicSwitch](../ModularFractions/DyadicSwitch.lean) handles the modulus 1 and the final incomplete dyadic block. [BlockIntegral](../ModularFractions/BlockIntegral.lean) and [BlockControl](../ModularFractions/BlockControl.lean) prove `Shape.Profile.to_product`. The bound required in `Shape.ProductEstimate` is exactly the one real integral (product), after the substitution $t=Su$, with arbitrary subranges of a dyadic block.
 
+- [ScalePoint](../ModularFractions/ScalePoint.lean) and [ProductPower](../ModularFractions/ProductPower.lean) control the entire real line. [ProductNormalize](../ModularFractions/ProductNormalize.lean) gives `Shape.normalized_product` after separating the divisor loss from the normalized rows. Its only remaining analytic input is the lower moment with a quartic weight.
+
 Lemmas 5.1, 5.2 and 7.1, the expansion of the smooth moment and the reduction to separate rows in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open.
