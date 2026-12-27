@@ -62,4 +62,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [Moderate](../ModularFractions/Moderate.lean), [PowerCost](../ModularFractions/PowerCost.lean), [LongMoment](../ModularFractions/LongMoment.lean) and [OneLabel](../ModularFractions/OneLabel.lean) integrate the estimates of §5 under a polynomial moment condition on the averaging measure. [RoughBound](../ModularFractions/RoughBound.lean) closes the induction step on rows with rough denominators, uniformly in the initial scale bound.
 
+- [SmoothSplit](../ModularFractions/SmoothSplit.lean), [SmoothWeight](../ModularFractions/SmoothWeight.lean), [LongLabel](../ModularFractions/LongLabel.lean) and [Reassemble](../ModularFractions/Reassemble.lean) restore all coefficients. `Shape.Profile.induction_step` gives the desired bound for any family of positive measures with the prescribed Fourier transform and a uniform polynomial moment estimate, under the preceding order of the sharp-interval bound.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open.

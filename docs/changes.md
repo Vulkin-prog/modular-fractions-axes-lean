@@ -88,4 +88,8 @@ Split each square sum at $R=N/Z$. The same long part bounds both long sums. Jens
 
 The starting coefficient may depend on the scale bound. Proposition 6.1 and the long-divisor estimate give a number D independent of that bound. The two short terms send any admissible coefficient L for the full power to D + L/4. Increase the initial estimate to n + 2D + 2 with n a natural number. Each step removes at least one unit of n, down to 2D + 2. This replaces the choice of a least admissible norm constant and leaves the measure and Q,T fixed throughout.
 
+## §7 · Restoring the coefficients
+
+Dividing by small primes produces the exact finite partition by smooth factors. Both parts, above and below N/Z, admit the same weight r^(−η). For short divisors use the elementary divisor bound with exponent 1/2. For long divisors use r ≤ 2N to pay for r^η from the unused N^η in the cost. Thus only one convergent sum over integers supported on a fixed set of primes is needed. The logarithmic count of smooth integers and the truncation in the real variable can be omitted.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
