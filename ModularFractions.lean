@@ -13,3 +13,4 @@ public import ModularFractions.BlockControl
 public import ModularFractions.ProductNormalize
 public import ModularFractions.HybridBase
 public import ModularFractions.Coprime
+public import ModularFractions.MarkedVertex

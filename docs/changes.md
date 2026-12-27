@@ -64,4 +64,8 @@ For a nonnegative function $g$, suppose the integral on $[-m,m]$ is at most $Am^
 
 For each active block, $DT\le MU$ and $U\le DS$ suffice to give $N^2\mathcal B_{k-1}(D,S)\le M\mathcal B_k(Q,T)$ with exactly the same $M\ge1$. The argument includes $k=1$. An explicit common polynomial in the original scale controls the secondary scales, the logarithmic count and all divisor weights. The final estimate is for the sum before switching, on arbitrary normalized rows. In particular it applies to the conjugate rows of the moment. Only the sharp-interval induction hypothesis at order $2k-2$ is used.
 
+## §7 · A marked vertex
+
+Use the graph contraction on the full finite sum of nontrivial assignments. One endpoint must have least common multiple different from one. Summing over the choice of that endpoint costs the number of vertices. The square sum at the marked endpoint can then be restricted to the exceptional labels, including the small-label case. The bound is valid for arbitrary finite sets of positive labels. The Möbius weights can first be left intact.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

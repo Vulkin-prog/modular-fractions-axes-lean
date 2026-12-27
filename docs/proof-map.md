@@ -52,4 +52,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [BlockBudget](../ModularFractions/BlockBudget.lean), [BlockLoss](../ModularFractions/BlockLoss.lean) and [BlockEstimate](../ModularFractions/BlockEstimate.lean) control all three terms with one polynomial scale. [Coprime](../ModularFractions/Coprime.lean) proves Proposition 6.1 as `Shape.Profile.coprime`. Its left side is the original pairwise contribution before changing modulus. Its only moment hypothesis is `Shape.Hybrid (k-1)`, supplied for $k=1$ by `Shape.hybrid_zero`.
 
+- [EdgeGrid](../ModularFractions/EdgeGrid.lean) and [Incidence](../ModularFractions/Incidence.lean) identify the iterated sums of `pair_contraction` with finite products of label sets and bound each least common multiple fibre. [MarkedVertex](../ModularFractions/MarkedVertex.lean) proves `Graph.marked_contraction` with one exceptional factor.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open.
