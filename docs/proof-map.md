@@ -96,4 +96,7 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [IwaniecLinearSieve](../ModularFractions/IwaniecLinearSieve) ports the parts of Jason Davies’s formalization needed for the Rosser inequalities, the two main-term comparisons, Theorem 4 of Iwaniec (1971), Mertens’ product formula and the constants in the delay equations. See [NOTICE](../NOTICE) for revisions and credits.
 
+- [Separated](../ModularFractions/Separated.lean), [NaturalOrder](../ModularFractions/NaturalOrder.lean), [RankOrder](../ModularFractions/RankOrder.lean) and [SeparationRules](../ModularFractions/SeparationRules.lean) separate Boolean combinations of one-variable comparisons exactly. A strict comparison costs at most `1+2 log X` in the sum of absolute coefficients.
+- [PrimeWord](../ModularFractions/PrimeWord.lean), [SmallPrefix](../ModularFractions/SmallPrefix.lean) and [PrimeSplit](../ModularFractions/PrimeSplit.lean) split every Rosser divisor into two factors within the prescribed budgets and bound the length of the list of large-prime decisions.
+
 Theorem 2.1, Propositions 4.1 and 6.1, Lemmas 5.1, 5.2 and 7.1 and Theorem 9.1 are proved. Theorems 1.1 and 1.2 on prime counts and sifted integers remain open.

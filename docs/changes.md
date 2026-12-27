@@ -154,4 +154,10 @@ The grid proof gives every `0 < c < σ(k−1)/(8k)` in place of `c = σ/200`, fo
 
 The inequalities with the full signed sums over the Rosser supports are available for both signs. The main terms can be compared with the case of all primes. The imported results concern the 1971 paper. The form of the error term quoted in the manuscript is from 1980. A separate proof must handle the remainder after the main term has been split off. The pinned Zeta23 and LeanLab dependencies emit deprecation and linter warnings under Lean 4.37.1. The selected port here builds without local warnings.
 
+## §10 · An exact route to the remainder
+
+The ordinary Rosser supports admit a deterministic split when the two length bounds satisfy `M N ≥ y T`, for sieve level `y` and slack `T ≥ 1`. Place each prime above `T` on the left if it fits and on the right otherwise. At each step the square of the next prime is at most the current level. For the remaining small primes take the longest fitting prefix on the left. If a tail is left, the unused budget there is smaller than `T`, so the whole tail fits on the right. Only the decisions above `T` need to be recorded. With a fixed positive power of `X` for `T`, their number is bounded independently of `X`.
+
+A finite Fourier identity separates equality at cost one. Integer comparison then costs one per binary digit. Ranking the possible keys permits arbitrary real comparisons without a separation hypothesis. The coefficients in these identities may be complex. The aim is to feed the resulting logarithmic losses into the power saving of §9.
+
 Theorem 2.1, Propositions 4.1 and 6.1, Lemmas 5.1, 5.2 and 7.1 and Theorem 9.1 are proved. Theorems 1.1 and 1.2 on prime counts and sifted integers remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

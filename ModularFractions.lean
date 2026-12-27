@@ -37,3 +37,5 @@ public import ModularFractions.ProgressionMoment
 public import ModularFractions.IwaniecLinearSieve.General.RosserK
 public import ModularFractions.IwaniecLinearSieve.EulerGamma.TheoremFour
 public import ModularFractions.IwaniecLinearSieve.EulerGamma.LemmaFive
+public import ModularFractions.PrimeSplit
+public import ModularFractions.SeparationRules
