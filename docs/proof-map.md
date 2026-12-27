@@ -54,4 +54,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [EdgeGrid](../ModularFractions/EdgeGrid.lean) and [Incidence](../ModularFractions/Incidence.lean) identify the iterated sums of `pair_contraction` with finite products of label sets and bound each least common multiple fibre. [MarkedVertex](../ModularFractions/MarkedVertex.lean) proves `Graph.marked_contraction` with one exceptional factor.
 
+- [PairMobius](../ModularFractions/PairMobius.lean), [PairRows](../ModularFractions/PairRows.lean) and [PairSum](../ModularFractions/PairSum.lean) give `Graph.sieve`, `Shape.independent_eq` and `Shape.discrepancy_eq`. [PairTail](../ModularFractions/PairTail.lean) controls the discrepancy for rough rows with `Shape.discrepancy_tail`.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open.

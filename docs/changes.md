@@ -68,4 +68,8 @@ For each active block, $DT\le MU$ and $U\le DS$ suffice to give $N^2\mathcal B_{
 
 Use the graph contraction on the full finite sum of nontrivial assignments. One endpoint must have least common multiple different from one. Summing over the choice of that endpoint costs the number of vertices. The square sum at the marked endpoint can then be restricted to the exceptional labels, including the small-label case. The bound is valid for arbitrary finite sets of positive labels. The Möbius weights can first be left intact.
 
+## §7 · Signs and exceptional divisors
+
+On each edge the label runs from $1$ to $\lfloor 2N\rfloor$. The Möbius product imposes pairwise coprimality exactly. Only after removing the all-ones assignment is absolute value taken. The row at the marked vertex has least common multiple different from one. If it is at most $p_0$, the row vanishes on the rough support. Thus at every point the error is bounded by $2k$ times the product of the square root over $r>p_0$ and $2k-1$ copies of the full square root, without a residue average or any loss.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
