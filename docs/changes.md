@@ -60,4 +60,8 @@ Apply Lemma 5.1 at the enlarged scale $Y(1+|u|)$. For an exponent at most one th
 
 For a nonnegative function $g$, suppose the integral on $[-m,m]$ is at most $Am^2$ at each positive integer $m$. Majorize the quartic weight on $[-N,N]$ by the sum of $m^{-4}$ times the indicators of those intervals up to $m=N+1$. The term with $m=1+\lfloor |u|\rfloor$ suffices pointwise. A telescoping bound on $\sum m^{-2}$ gives an integral at most $2A$ on the whole line. Dilation supplies the required quadratic growth for the sharp moment. The case $k=0$ follows separately from the exact mass, retaining every nonzero residue.
 
-Lemmas 5.1, 5.2 and 7.1, the expansion of the smooth moment and the reduction to separate rows in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §6 · The three terms and the original coprime contribution
+
+For each active block, $DT\le MU$ and $U\le DS$ suffice to give $N^2\mathcal B_{k-1}(D,S)\le M\mathcal B_k(Q,T)$ with exactly the same $M\ge1$. The argument includes $k=1$. An explicit common polynomial in the original scale controls the secondary scales, the logarithmic count and all divisor weights. The final estimate is for the sum before switching, on arbitrary normalized rows. In particular it applies to the conjugate rows of the moment. Only the sharp-interval induction hypothesis at order $2k-2$ is used.
+
+Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

@@ -10,7 +10,7 @@ An open section may contain checked intermediate results. Its full statement is 
 | 3 | Comparison with earlier estimates | Supporting argument | Open |
 | 4 | A real frequency in the moment | `prop:real` | Open |
 | 5 | Two bounds from geometric sums | `lem:point`, `lem:near` | 5.1 and 5.2 proved |
-| 6 | The complementary modulus | `prop:coprime` | Divisor switch proved, estimate open |
+| 6 | The complementary modulus | `prop:coprime` | 6.1 proved under its stated induction hypothesis |
 | 7 | Denominators with a common prime | `lem:shrink` | 7.1 proved, remaining induction open |
 | 8 | Taking both maxima before averaging | Supporting argument | Open |
 | 9 | A bilinear remainder in an arithmetic progression | `th:bilin` | Open |
@@ -50,4 +50,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [SlabLayers](../ModularFractions/SlabLayers.lean), [Dilation](../ModularFractions/Dilation.lean), [LowerEnergy](../ModularFractions/LowerEnergy.lean) and [HybridBase](../ModularFractions/HybridBase.lean) give `Signals.weighted_of_slabs`, `Shape.Hybrid.weighted` and `Shape.hybrid_zero`. The induction hypothesis used for the positive product has a sharp real window and a sharp modulus interval.
 
-Lemmas 5.1, 5.2 and 7.1, the expansion of the smooth moment and the reduction to separate rows in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open.
+- [BlockBudget](../ModularFractions/BlockBudget.lean), [BlockLoss](../ModularFractions/BlockLoss.lean) and [BlockEstimate](../ModularFractions/BlockEstimate.lean) control all three terms with one polynomial scale. [Coprime](../ModularFractions/Coprime.lean) proves Proposition 6.1 as `Shape.Profile.coprime`. Its left side is the original pairwise contribution before changing modulus. Its only moment hypothesis is `Shape.Hybrid (k-1)`, supplied for $k=1$ by `Shape.hybrid_zero`.
+
+Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open.
