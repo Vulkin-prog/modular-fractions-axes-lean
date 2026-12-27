@@ -56,4 +56,8 @@ Take the ceiling of the binary logarithm of each positive modulus, beginning wit
 
 Apply Lemma 5.1 at the enlarged scale $Y(1+|u|)$. For an exponent at most one this costs at most $1+|u|$ on each of two factors. Bound the other $2k-2$ factors by the largest modulus to that power, then by the sum of those powers. The weight $(1+|u|)^{-6}$ still leaves $(1+|u|)^{-4}$. This works at $k=1$ as well, even when all row sums vanish. No truncation or estimate for the discarded tail is needed.
 
+## §6 · The weighted lower moment from nested intervals
+
+For a nonnegative function $g$, suppose the integral on $[-m,m]$ is at most $Am^2$ at each positive integer $m$. Majorize the quartic weight on $[-N,N]$ by the sum of $m^{-4}$ times the indicators of those intervals up to $m=N+1$. The term with $m=1+\lfloor |u|\rfloor$ suffices pointwise. A telescoping bound on $\sum m^{-2}$ gives an integral at most $2A$ on the whole line. Dilation supplies the required quadratic growth for the sharp moment. The case $k=0$ follows separately from the exact mass, retaining every nonzero residue.
+
 Lemmas 5.1, 5.2 and 7.1, the expansion of the smooth moment and the reduction to separate rows in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

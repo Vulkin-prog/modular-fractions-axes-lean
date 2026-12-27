@@ -48,4 +48,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [ScalePoint](../ModularFractions/ScalePoint.lean) and [ProductPower](../ModularFractions/ProductPower.lean) control the entire real line. [ProductNormalize](../ModularFractions/ProductNormalize.lean) gives `Shape.normalized_product` after separating the divisor loss from the normalized rows. Its only remaining analytic input is the lower moment with a quartic weight.
 
+- [SlabLayers](../ModularFractions/SlabLayers.lean), [Dilation](../ModularFractions/Dilation.lean), [LowerEnergy](../ModularFractions/LowerEnergy.lean) and [HybridBase](../ModularFractions/HybridBase.lean) give `Signals.weighted_of_slabs`, `Shape.Hybrid.weighted` and `Shape.hybrid_zero`. The induction hypothesis used for the positive product has a sharp real window and a sharp modulus interval.
+
 Lemmas 5.1, 5.2 and 7.1, the expansion of the smooth moment and the reduction to separate rows in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open.

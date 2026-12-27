@@ -11,3 +11,4 @@ public import ModularFractions.ListPhase
 public import ModularFractions.ListOrder
 public import ModularFractions.BlockControl
 public import ModularFractions.ProductNormalize
+public import ModularFractions.HybridBase
