@@ -25,14 +25,14 @@ The step from (K) to (shrunk) holds for any finite set of positive moduli, arbit
 
 - Use Bézout's identity to permute the nonzero residues by $xf\overline r$ when $r$ is coprime to the modulus. The other moduli have zero contribution before the comparison.
 - Use $H'=\max(1,H/f)$ also for $f>H$, where the restricted rows vanish. This replaces a sum depending on the support by the full divisor sum. The inequalities for $Y'$, $H'/Z'$ and the moment budget continue to hold.
-- Jensen's finite power inequality followed by integration gives the exact factor $\tau(r)$. The proof only needs roughness for the shortened rows. The stated result follows from roughness of the original rows. No minimality or attainment of $K$ is used. Proving (K) with a bounded constant remains part of Proposition 4.1.
+- Jensen's finite power inequality followed by integration gives the exact factor $\tau(r)$. The proof only needs roughness for the shortened rows. The stated result follows from roughness of the original rows. No minimality or attainment of $K$ is used. The proof of Proposition 4.1 below supplies a bounded constant in (K).
 
 ## §§5–6 · Summing the cost of the missing residue
 
 - The harmonic estimate works with a continuously differentiable cutoff. A uniform Riemann sum estimate followed by Möbius inversion treats every scale. The coefficient is identified by evaluating a constant test function at a mesh whose denominator equals the full product. This avoids a separate Euler product computation. The change of variable for the reciprocal cutoff is performed on a compact interval away from zero.
 - For a nonzero signed numerator the sign of the new divisor is forced. Keeping its absolute value converts the weight to the reciprocal cutoff and leaves both removed zero residues explicit. The orthogonality identity allows a nonunit additive argument.
 - A telescoping kernel with weights $1/i-1/(i+1)$ controls the singular sum over all lists, including repeated denominators and zero numerators. It also covers $U<1$ without a separate bound. The weighted comparison requires primitivity and pairwise coprimality only on the support of the multiplying weight. It holds for arbitrary bounded complex weights there.
-- The result controls the difference of the two sums in §6. The estimate for the new sum and its use in the full moment remain to be proved.
+- The result controls the difference of the two sums in §6. The estimate for the new sum is combined with this comparison in the proof of the full moment.
 
 ## §6 · Deterministic separation of the pairs
 
@@ -152,7 +152,7 @@ The grid proof gives every `0 < c < σ(k−1)/(8k)` in place of `c = σ/200`, fo
 
 ## §10 · Input from Iwaniec (1971)
 
-The inequalities with the full signed sums over the Rosser supports are available for both signs. The main terms can be compared with the case of all primes. The imported results concern the 1971 paper. The form of the error term quoted in the manuscript is from 1980. A separate proof must handle the remainder after the main term has been split off. The pinned Zeta23 and LeanLab dependencies emit deprecation and linter warnings under Lean 4.37.1. The selected port here builds without local warnings.
+The inequalities with the full signed sums over the Rosser supports are available for both signs. The main terms can be compared with the case of all primes. The imported results concern the 1971 paper. The form of the error term quoted in the manuscript is from 1980. The next two steps give a separate proof for the remainder. The pinned Zeta23 and LeanLab dependencies emit deprecation and linter warnings under Lean 4.37.1. The selected port here builds without local warnings.
 
 ## §10 · An exact route to the remainder
 
@@ -164,7 +164,7 @@ A finite Fourier identity separates equality at cost one. Integer comparison the
 
 The finite split gives a direct alternative to importing the bilinear version of the 1980 sieve. For a fixed integer `l` with `T^l > y`, the extra cost is at most the number of binary words of length at most `l` times `(2+2 log X)^(31+6l)`. This crude upper bound on the sum of absolute coefficients is sufficient because Theorem 9.1 saves a power. It is independent of the number of terms in the representation.
 
-For each word the two factor lists determine the original divisor uniquely. The suffix of small primes is recovered by concatenation. Its Rosser tests reduce to two maxima, one for each list, with the parity of the first list selecting the parity on the second. There is no truncation of the suffix and no averaging over the level. Squarefreeness supplies the identity for the Möbius sign. Applying the bilinear theorem to each separated term gives a nonnegative function of the modulus alone which majorizes the absolute signed error simultaneously for every reduced class and every endpoint in `[0,X]`. Its dyadic sum is eventually at most `X^(1-c)` for any fixed `0<c<σ(k−1)/(8k)` in the bilinear window, subject to `Rosser.Room`. These are statements about the remainder. The main terms still require a separate calculation.
+For each word the two factor lists determine the original divisor uniquely. The suffix of small primes is recovered by concatenation. Its Rosser tests reduce to two maxima, one for each list, with the parity of the first list selecting the parity on the second. There is no truncation of the suffix and no averaging over the level. Squarefreeness supplies the identity for the Möbius sign. Applying the bilinear theorem to each separated term gives a nonnegative function of the modulus alone which majorizes the absolute signed error simultaneously for every reduced class and every endpoint in `[0,X]`. Its dyadic sum is eventually at most `X^(1-c)` for any fixed `0<c<σ(k−1)/(8k)` in the bilinear window, subject to `Rosser.Room`. These are statements about the remainder. The next calculation treats the main terms.
 
 ## §10 · Main terms and endpoints
 
@@ -183,5 +183,11 @@ The two coefficients are then `2/b+ε` and `(2/b) log(b/z−1)−ε`. This uses 
 The gap in the level comparison factors as
 `(ω(k+2)−k)(k+1−ω(k+3)) / (k(k−1)(4−6(1−ω)))`.
 This replaces the appeal to convexity by a finite identity and also gives the precise equality cases. The optimum is compared with every integral moment order `2j` for `j≥2`.
+
+## §1 · Allowing the cutoff to vary with the modulus, class and interval
+
+One exceptional set and one exponent `δ=δ(ω,ε)>0` suffice simultaneously for every `D/4≤z≤D/2`. With a fixed tolerance `ε/2`, a finite family of cutoffs `t<D/2` suffices. At each interior point use continuity of the lower coefficient to choose a slightly larger cutoff, then a neighborhood of the point on which the same choice works. Near `D/2` the relaxed coefficient is nonpositive, so the count is automatically large enough. Extract a finite subcover, combine the exceptional sets by decreasing the exponent, and use that the count decreases with the cutoff. The upper bound uses the same exceptional set. This argument yields no assertion at zero tolerance.
+
+The upper excess on arbitrary intervals follows directly from the signed error majorant, without a separate short-interval argument. The estimate relative to prime moduli is a power saving as well. If the total exceptional size is at most `8 Q X^(−δ)`, then its ratio to the number of primes in the block is eventually at most `X^(−δ/2)`. For a cutoff `X^(1/d)`, equality in the factor-count bound is possible only for a prime `d`th power at the endpoint. Here `d` is any positive integer.
 
 All nine numbered results are proved in Lean 4.37.1. The proof of the two sieve bounds uses the Rosser sieve and exact separation of its remainder. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

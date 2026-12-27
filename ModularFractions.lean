@@ -42,3 +42,8 @@ public import ModularFractions.SeparationRules
 public import ModularFractions.RosserSaving
 public import ModularFractions.JointExcess
 public import ModularFractions.PrimeBounds
+public import ModularFractions.IntervalExcess
+public import ModularFractions.UniformRough
+public import ModularFractions.PrimeModuli
+public import ModularFractions.NumericalValues
+public import ModularFractions.FewFactors

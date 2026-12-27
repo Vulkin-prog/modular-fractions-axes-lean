@@ -51,3 +51,7 @@ LeanLab is adapted from GoldbachLean. Copyright 2026 Steve Hubbard.
 Includes code by the PrimeNumberTheoremAnd contributors. Apache License 2.0.
 https://github.com/Vulkin-prog/elliott-halberstam-windows-lean/tree/4efb3b705af54850a096b06076dcd656c5898155
 See THIRD_PARTY/goldbach-lean/NOTICE in that repository for full credits.
+
+PrimeModuli adapts the dyadic prime count in PrimeResidues.PrimeWindow.
+Copyright 2026 Brice Pouly. Apache License 2.0.
+https://github.com/Vulkin-prog/two-prime-residues-lean/blob/d10c6c135cae8eb9598592ce1e4bd730a51b7ca0/PrimeResidues/PrimeWindow.lean

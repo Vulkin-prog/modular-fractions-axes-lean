@@ -1,20 +1,20 @@
 # Proof map for axes
 
 The table follows the section order and source labels of [the published article](https://doi.org/10.5281/zenodo.25584766).
-An open section may contain checked intermediate results. Its full statement is still pending.
+Each of the nine numbered statements has a proof. The links below also cover the intermediate reductions and extensions.
 
 | Section | Subject | Article labels | Status |
 | --- | --- | --- | --- |
-| 1 | How many primes can a single class contain? | `th:BT`, `th:rough` | Open |
-| 2 | An even moment of modular fractions | `th:moment` | Open |
-| 3 | Comparison with earlier estimates | Supporting argument | Open |
-| 4 | A real frequency in the moment | `prop:real` | Open |
-| 5 | Two bounds from geometric sums | `lem:point`, `lem:near` | 5.1 and 5.2 proved |
-| 6 | The complementary modulus | `prop:coprime` | 6.1 proved under its stated induction hypothesis |
-| 7 | Denominators with a common prime | `lem:shrink` | 7.1 proved, remaining induction open |
-| 8 | Taking both maxima before averaging | Supporting argument | Open |
-| 9 | A bilinear remainder in an arithmetic progression | `th:bilin` | Open |
-| 10 | The sieve and the choice of moment | Supporting argument | Open |
+| 1 | How many primes can a single class contain? | `th:BT`, `th:rough` | Theorems 1.1 and 1.2 proved |
+| 2 | An even moment of modular fractions | `th:moment` | Theorem 2.1 proved, both endpoint conventions |
+| 3 | Comparison with earlier estimates | Supporting argument | Historical comparisons and references |
+| 4 | A real frequency in the moment | `prop:real` | Proposition 4.1 proved |
+| 5 | Two bounds from geometric sums | `lem:point`, `lem:near` | Lemmas 5.1 and 5.2 proved |
+| 6 | The complementary modulus | `prop:coprime` | Proposition 6.1 and induction verified |
+| 7 | Denominators with a common prime | `lem:shrink` | Lemma 7.1 and the full induction proved |
+| 8 | Taking both maxima before averaging | Supporting argument | Both interval maxima proved |
+| 9 | A bilinear remainder in an arithmetic progression | `th:bilin` | Theorem 9.1 proved |
+| 10 | The sieve and the choice of moment | Supporting argument | Both sieve applications proved |
 
 ## Verified components
 
@@ -107,5 +107,8 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [MomentChoice](../ModularFractions/MomentChoice.lean), [MomentCurve](../ModularFractions/MomentCurve.lean) and [MomentOptimum](../ModularFractions/MomentOptimum.lean) give existence of a branch, the endpoint agreement, optimality and the coefficient bound.
 - [JointExceptional](../ModularFractions/JointExceptional.lean), [SieveWindow](../ModularFractions/SieveWindow.lean), [SievePowers](../ModularFractions/SievePowers.lean) and [MomentLimit](../ModularFractions/MomentLimit.lean) prove the exception estimate and the extension. [PrimeBounds](../ModularFractions/PrimeBounds.lean) gives Theorems 1.1 and 1.2 in `BrunTitchmarsh.prime_bound` and `BrunTitchmarsh.rough_bound`.
+
+- [IntervalExcess](../ModularFractions/IntervalExcess.lean) gives the all-interval excess estimate. [PrimeModuli](../ModularFractions/PrimeModuli.lean) compares the exception count with the prime moduli in the same block. [NumericalValues](../ModularFractions/NumericalValues.lean) and [FewFactors](../ModularFractions/FewFactors.lean) cover Table 1, the strict decimals and the possible cube at the endpoint.
+- [CutoffCover](../ModularFractions/CutoffCover.lean), [CommonSet](../ModularFractions/CommonSet.lean) and [UniformRough](../ModularFractions/UniformRough.lean) prove the simultaneous extension in `BrunTitchmarsh.uniform`.
 
 All nine numbered results are proved in Lean 4.37.1. The proof of the two sieve bounds uses the Rosser sieve and exact separation of its remainder.
