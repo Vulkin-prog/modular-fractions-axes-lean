@@ -20,3 +20,5 @@ public import ModularFractions.TailAverage
 public import ModularFractions.RoughBound
 public import ModularFractions.Reassemble
 public import ModularFractions.HybridMoment
+public import ModularFractions.TreeCover
+public import ModularFractions.CommonSigns

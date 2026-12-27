@@ -66,4 +66,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - **Proposition 4.1.** [HybridMoment](../ModularFractions/HybridMoment.lean) proves `Shape.hybrid_dyadic` and `Shape.hybrid_smooth` for all positive orders. [WindowMeasure](../ModularFractions/WindowMeasure.lean), [WindowGrowth](../ModularFractions/WindowGrowth.lean) and [WindowMoment](../ModularFractions/WindowMoment.lean) recover the normalized integral in the paper. [Autocorrelation](../ModularFractions/Autocorrelation.lean) and [Majorants](../ModularFractions/Majorants.lean) supply the two smooth majorants used in `Shape.hybrid_all`.
 
+- [Reproduce](../ModularFractions/Reproduce.lean), [Trace](../ModularFractions/Trace.lean) and [Total](../ModularFractions/Total.lean) recover the bound at zero real frequency in §8. [CommonSigns](../ModularFractions/CommonSigns.lean) obtains one choice of signs for all residues by successive applications of the parallelogram identity. [TreeGrid](../ModularFractions/TreeGrid.lean) and [TreeCover](../ModularFractions/TreeCover.lean) adapt the binary grid of the Numerators project to both axes.
+
 Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open.

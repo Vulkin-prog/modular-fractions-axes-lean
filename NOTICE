@@ -18,3 +18,12 @@ The diagnostic commands are kept outside the proof library.
 Targeted imports from Brice Pouly’s PrimeVariance (Apache-2.0).
 https://github.com/Vulkin-prog/prime-variance-lean/tree/ee507c1dca1c2d8ad825ade691d9069d1abea1ce
 Original notices and attributions are preserved in that dependency.
+
+ModularFractions/TreeGrid.lean and ModularFractions/TreeCover.lean
+Adapted from Brice Pouly’s FreeNumerator/Mesh.lean and FreeNumerator/Nodes.lean
+(Apache-2.0) in Kloosterman fractions with a free numerator and convolutions in
+arbitrary residue classes, https://doi.org/10.5281/zenodo.25572690
+https://github.com/Vulkin-prog/kloosterman-numerators-lean/tree/10eb0438cc093ea16e70c6c03ead90046f72bcfa/FreeNumerator
+The grid and the segment predicate are adapted to the positive integers up to
+a real endpoint, for use on the denominator and both numerator axes. No other
+parts of that project are needed here.

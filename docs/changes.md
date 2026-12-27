@@ -96,4 +96,10 @@ Dividing by small primes produces the exact finite partition by smooth factors. 
 
 The final two bounds hold for any nonnegative Schwartz weight with compactly supported Fourier transform. The smooth version works for any nonnegative smooth modulus cutoff supported in a compact subinterval of the positive axis. Neither weight needs a lower bound in these conclusions. The proof uses fixed auxiliary majorants in the induction. In the real variable a normalized bump of integral two supported in [−1/6,1/6] gives the square of a Fourier transform. Plancherel expresses its transform as an autocorrelation, supported in [−1/3,1/3]. The integral is normalized by 1/T exactly as in the paper.
 
+## §8 · A deterministic block inequality
+
+The zero-frequency estimate uses the fourth-power decay weight already available in §6. The denominator-block inequality follows by adding one block at a time. For complex numbers u and v the parallelogram identity and convexity give
+2(|u|^(2k) + |v|^(2k)) ≤ |u+v|^(2k) + |u−v|^(2k).
+After aggregation, choose the better sign. This choice is common to all moduli and all residues, so the resulting rows are admissible. There is no need to construct independent random signs.
+
 Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved, including the full induction on the moment order. The four theorems on the two maxima, bilinear progressions and prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
