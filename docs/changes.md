@@ -44,4 +44,8 @@ For the auxiliary variables $z=Sy$ and $l=\log(P/N^s)$ take the compact family w
 
 The original support can have gaps. The interval hull of each nonzero row preserves its diameter, whereas the primitive restriction stays in the weight. The identity $W(|x|)=W(x)+W(-x)$ lets the two signs use a common finite range before we separate the rows. The list formulas still hold on added lists with noncoprime denominators. No new divisor switch is applied to those lists.
 
-Lemmas 5.1, 5.2 and 7.1, the complementary-divisor step, uniform Fourier separation and the row expansion in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
+## §6 · The moment before and after the switch
+
+The integration argument first uses only finiteness of the frequency measure and its characteristic function. This makes the contribution of the lists with a shared denominator factor explicit and keeps it unchanged through the switch. Conjugation of a row sends each difference at $j$ to a conjugate difference in reverse order at $-j-1$. There is no cost in variation. Interchanging the inverse Fourier integrals with the finite expansion uses the integrability of each slice established in the inversion proof.
+
+Lemmas 5.1, 5.2 and 7.1, the expansion of the smooth moment and the reduction to separate rows in §6 are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.
