@@ -89,4 +89,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [LabelInjection](../ModularFractions/LabelInjection.lean), [SampledPairs](../ModularFractions/SampledPairs.lean), [BilinearRange](../ModularFractions/BilinearRange.lean) and [SamplePower](../ModularFractions/SamplePower.lean) sample different nonzero residues for each admissible pair at fixed modulus. `power_bound` combines Hölder with the closed endpoint version of Theorem 2.1.
 
+- [BlockLength](../ModularFractions/BlockLength.lean), [BlockMesh](../ModularFractions/BlockMesh.lean), [MeshSaving](../ModularFractions/MeshSaving.lean), [IntervalSup](../ModularFractions/IntervalSup.lean) and [BlockSums](../ModularFractions/BlockSums.lean) choose the number of grid points. They control the actual supremum over all real endpoints and denominator subintervals on each block.
+
 Theorem 2.1, Propositions 4.1 and 6.1 and Lemmas 5.1, 5.2 and 7.1 are proved. Theorem 9.1 on bilinear progressions and Theorems 1.1 and 1.2 on prime counts remain open.
