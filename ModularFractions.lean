@@ -15,3 +15,4 @@ public import ModularFractions.HybridBase
 public import ModularFractions.Coprime
 public import ModularFractions.MarkedVertex
 public import ModularFractions.PairTail
+public import ModularFractions.SquarePower

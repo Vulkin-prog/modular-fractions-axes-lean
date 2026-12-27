@@ -72,4 +72,8 @@ Use the graph contraction on the full finite sum of nontrivial assignments. One 
 
 On each edge the label runs from $1$ to $\lfloor 2N\rfloor$. The Möbius product imposes pairwise coprimality exactly. Only after removing the all-ones assignment is absolute value taken. The row at the marked vertex has least common multiple different from one. If it is at most $p_0$, the row vanishes on the rough support. Thus at every point the error is bounded by $2k$ times the product of the square root over $r>p_0$ and $2k-1$ copies of the full square root, without a residue average or any loss.
 
+## §7 · Weighted powers
+
+For a finite sum $\sum_i w_i f_i$ with $w_i>0$ and $f_i\ge0$, let $c_i>0$ satisfy $\int f_i^k\le H c_i^k$. Apply convexity of $x^k$ to $f_i/c_i$ with weights proportional to $w_i c_i$ and then integrate. This gives $H(\sum_i w_i c_i)^k$ for the moment of the sum. The proof treats an empty set separately. The application takes $c_i=b(i)^2$ from Lemma 7.1.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open. The changes above concern the reasoning recorded in Lean. No change has been made to the published article.

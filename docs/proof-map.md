@@ -56,4 +56,6 @@ An open section may contain checked intermediate results. Its full statement is 
 
 - [PairMobius](../ModularFractions/PairMobius.lean), [PairRows](../ModularFractions/PairRows.lean) and [PairSum](../ModularFractions/PairSum.lean) give `Graph.sieve`, `Shape.independent_eq` and `Shape.discrepancy_eq`. [PairTail](../ModularFractions/PairTail.lean) controls the discrepancy for rough rows with `Shape.discrepancy_tail`.
 
+- [Mean](../ModularFractions/Mean.lean) and [IndependentMean](../ModularFractions/IndependentMean.lean) integrate the difference from the pairwise contribution, with explicit integrability conditions. [Jensen](../ModularFractions/Jensen.lean) and [SquarePower](../ModularFractions/SquarePower.lean) reduce the positive square-function estimates to bounds on the individual moment norms.
+
 Lemmas 5.1, 5.2 and 7.1 and Proposition 6.1 under its stated induction hypothesis are proved. The moment induction, sieve input and estimates for prime counts remain open.
